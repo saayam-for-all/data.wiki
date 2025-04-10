@@ -45,7 +45,7 @@ Mohammed Sohail Shaik & Vishwa Patel
 
 - Lead: Vishwa Patel
 
-- Progress: Currently volunteer working on the assigned 
+- Progress: Currently, volunteers are working on the assigned Git tasks. Trying to identify inactive volunteers and filter out the team. 
 
 - Challenges/Blockers: None reported.
 
