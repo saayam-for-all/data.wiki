@@ -105,16 +105,6 @@ Mohammed Sohail Shaik & Vishwa Patel
 
 - Next Steps: Wrap up current testing tasks and decide next area of contribution next week.
 
-### Training & Learning Plan:
-
-Continue mentorship and focus on upskilling current volunteers rather than onboarding new ones.
-
-### Challenges/Blockers:
-
-- Lack of coordination and collaboration tools.
-
-- Issues with GitHub organization and clarity around tasks.
-
 ### Action Item: 
 
 - Focus will remain to track the active volunteer and to make sure active volunteer are assigned with active Git iD..
