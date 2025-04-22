@@ -60,17 +60,53 @@ Build a scalable, automated pipeline to keep nonprofit data fresh, clean, catego
 
 ---
 
-# Non-profit IRS database schema
+# 📄 IRS Organizations Dataset Schema
 
-Column Name | Data Type | Constraints | Description
-EIN | VARCHAR(10) | Primary Key, Not Null | Unique Employer Identification Number
-NAME | VARCHAR(70) | Not Null | Organization name
-STREET | VARCHAR(35) |  | Street address
-CITY | VARCHAR(17) |  | City name
-STATE | VARCHAR(2) |  | State code
-ZIPCODE | VARCHAR(10) |  | Zip code
-TAX_PERIOD | VARCHAR(6) | Not Null | Format: YYYYMM — tax period of latest return (used to determine active status)
-NTEE_CD | VARCHAR(3) | Not Null | NTEE classification code (primary exempt activity)
-FOUNDATION | INT |  | Type of foundation
+## 🗃️ Table: ORGANIZATIONS
+
+| Column Name | Data Type     | Constraints         | Description                                                   |
+|-------------|---------------|---------------------|---------------------------------------------------------------|
+| EIN         | VARCHAR(10)   | Primary Key, Not Null | Unique Employer Identification Number                         |
+| NAME        | VARCHAR(70)   | Not Null            | Organization name                                             |
+| STREET      | VARCHAR(35)   |                     | Street address                                                |
+| CITY        | VARCHAR(17)   |                     | City name                                                     |
+| STATE       | VARCHAR(2)    |                     | State code                                                    |
+| ZIPCODE     | VARCHAR(10)   |                     | Zip code                                                      |
+| TAX_PERIOD  | VARCHAR(6)    | Not Null            | Format: `YYYYMM` — tax period of latest return (active check) |
+| NTEE_CD     | VARCHAR(3)    | Not Null            | NTEE classification code (primary exempt activity)            |
+| FOUNDATION  | INT           |                     | Type of foundation                                            |
+
+
+## 🧠 FOUNDATION Code Descriptions
+
+- **11, 13** — Education: School-related orgs & college/university support  
+- **12** — Health Care: Hospitals or medical research orgs  
+
+
+## 🏷️ NTEE_CD Code Prefixes (Primary Sectors)
+
+| Prefix | Sector                          |
+|--------|---------------------------------|
+| `B`    | Education                       |
+| `E`    | Health Care                     |
+| `K`    | Food, Agriculture, Nutrition    |
+| `L`    | Housing and Shelter             |
+
+## 🔎 Code Examples by Category
+
+### 📘 Education (`B`)
+B12, B20, B21, B24, B25, B28, B40, B41, B42, B43, B50, B80, B82, B90
+
+### 🏥 Health Care (`E`, `F`, `G`)
+E12, E20, E21, E22, E24, E30, E31, E32, E40, E50, E60, E61, E62, E65, E80, E90, E91, E92  
+F20, F30, F32, F33, F52, F70  
+All G* codes
+
+### 🌽 Food, Agriculture, Nutrition (`K`)
+K12, K30, K31, K34, K35, K36, K6A, K6B, K6C, K6D, K6E, K6F, K91, K93, K95, K97, K99
+
+### 🏘️ Housing and Shelter (`L`)
+L11, L12, L21, L22, L24, L25, L30, L40, L41, L80, L82, L99
+
 
 
