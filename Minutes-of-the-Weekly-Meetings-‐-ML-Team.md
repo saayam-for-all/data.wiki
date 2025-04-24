@@ -13,6 +13,64 @@ Tuesday(Weekly) - 02:00 PM PST - Pacific Time (USA)
 
 <details>
 
+<summary>Meeting - 04/22/2025</summary>
+
+### Date & Time:
+- 04/22/2025 | 02:00PM PST
+
+### Meeting Lead:
+Mohammed Sohail Shaik & Aryan Wagh & Dimitri Zagorodnikov
+
+### Attendees:
+- Aryan Wagh 
+- Mohammed Sohail Shaik
+- Dimitri Zagorodnikov
+- Aishvarya Konda
+- Hemil
+- Ronit
+- Sai Krishna
+- Swathi Ramesh
+- Vignesh Sridhar
+- Lalit Sharma
+- Riya Uchagaonkar
+- Deeraj Thakkilpati
+- Varshini Nekkalapu
+- Supraja Anagandula
+
+### Topics Discussed:
+
+- Reviewed the project tracker, updated outstanding issues, and accurately categorized them for improved tracking and resolution
+
+- Discussed on moving away from Charity Navigator, and move forward with respectful scraping using the EIN-based URL (e.g. https://www.charitynavigator.org/ein/530196605), which should be acceptable given that it's public-facing and EIN-specific.
+
+- Discussed on getting the AWS access to the team.
+
+- Discussed on Task #30 about few visualizations and as part of Subtask #33 to support the analytics work. Swathi Ramesh needs some clarity to proceed with the Role-Based Access Control implementation, and I’ll join on Thursday to discuss it further.
+
+- Progress: Currently, volunteers are working on the assigned Git tasks. Trying to identify inactive volunteers and filter out the team. 
+
+- Challenges/Blockers: None reported.
+
+- Next Steps: Wrap up current testing tasks and decide next area of contribution next week.
+
+### Challenges/Blockers:
+
+- Issues with GitHub organization and clarity around tasks.
+
+- Multiple Volunteers are working on the same task and are not on the same page
+
+### Action Item: 
+
+- Focus will remain to track the active volunteer and to make sure active volunteer are assigned with active Git iD..
+
+- Improve GitHub organization and promote pair programming opportunities to enhance learning and collaboration.
+
+</details>
+
+---
+
+<details>
+
 <summary>Meeting - 04/15/2025</summary>
 
 ### Date & Time:
