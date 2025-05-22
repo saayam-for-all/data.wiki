@@ -51,6 +51,54 @@ Mohammed Sohail Shaik & Aryan Wagh
 
 <details>
 
+<summary>Meeting - 04/29/2025</summary>
+
+### Date & Time:
+- 04/29/2025 | 02:00PM PST
+
+### Meeting Lead:
+Mohammed Sohail Shaik & Aryan Wagh & Dimitri Zagorodnikov
+
+### Attendees:
+- Aryan Wagh 
+- Mohammed Sohail Shaik
+- Dimitri Zagorodnikov
+- Aishvarya Konda
+- Ajith Meda
+- Anany
+- Lalit Sharma
+- Riya Uchagaonkar
+- Sai Krishna
+- Sakshi Shah
+- Supraja Anagandula
+- Swathi Ramesh
+- Vignesh Sridhar
+- Deeraj Thakkilpati
+
+### Topics Discussed:
+
+- Discussed on uploading of good data in S3 buckets.
+
+- Spoke on getting the AWS access to the team.
+
+- Had a discussion on Data scrapping from the web site.
+
+- Discussed on Task #30 and Swathi Ramesh was planning on having the task reviewed by Vishwa. 
+
+### Challenges/Blockers:
+
+- Issues with GitHub organization and clarity around tasks.
+
+### Action Item: 
+
+- Focus will remain to track the active volunteer and to make sure active volunteer are assigned with active Git iD..
+
+</details>
+
+---
+
+<details>
+
 <summary>Meeting - 04/22/2025</summary>
 
 ### Date & Time:
