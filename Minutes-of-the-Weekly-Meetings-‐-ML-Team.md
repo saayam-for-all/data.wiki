@@ -13,6 +13,44 @@ Tuesday(Weekly) - 02:00 PM PST - Pacific Time (USA)
 
 <details>
 
+<summary>Meeting - 05/21/2025</summary>
+
+### Date & Time:
+- 05/21/2025 | 02:00PM PST
+
+### Meeting Lead:
+Mohammed Sohail Shaik & Aryan Wagh
+
+### Attendees:
+- Aryan Wagh 
+- Mohammed Sohail Shaik
+- Raj Avasarala
+- Swathi Ramesh
+- Kiran K V
+- Lokesh Vedullapalli
+- Varshini Nekkalapu
+- Vishnu Vardhan Manivannan
+
+### Topics Discussed:
+
+- Discussed on task 64, related to the data scraping and working with Charity Navigator to get the useful data.
+
+- Progress: Currently, volunteers are working on the assigned Git tasks. Trying to identify inactive volunteers and filter out the team, assign git tasks to the newly joined volunteers.
+
+### Challenges/Blockers:
+
+- Issues with GitHub organization and clarity around tasks.
+
+### Action Item: 
+- To create a document which acts as guide to the newly joined team members.
+- Focus will remain to track the active volunteer and to make sure active volunteer are assigned with active Git iD.
+
+</details>
+
+---
+
+<details>
+
 <summary>Meeting - 04/22/2025</summary>
 
 ### Date & Time:
