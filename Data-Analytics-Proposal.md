@@ -24,7 +24,7 @@ Volunteers carry out help requests for Saayam for All. These are the metrics we 
 1. Count the numbers of volunteers categorized by organization
 
 # Donors
-Donors donate to Saayam for All. The metrics we will visualize for donors are the following:
+The metrics we will visualize for donors are the following:
 1. Count the number of donors in the past 7 days, month, year or custom range
 2. Break down the number of donors by country and region
 
