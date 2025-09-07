@@ -27,6 +27,9 @@ Volunteers carry out help requests for Saayam for All. These are the metrics we 
 The metrics we will visualize for donors are the following:
 1. Count the number of donors in the past 7 days, month, year or custom range
 2. Break down the number of donors by country and region
+3. Top Donors by Contribution: Identify donors with the highest donation amounts in a given time period or region.
+4. Average Donation per Donor: Calculate the average donation amount per donor across selected periods.
+5. New Donor Trends : Monitor how many donors are new in a given time period.
 
 # Key Performance Indicators
 This is another metric we are using to determine how quickly help requests are being resolved:
