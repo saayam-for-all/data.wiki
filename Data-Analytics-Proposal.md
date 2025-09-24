@@ -49,4 +49,10 @@ We will use KPI's to analyze how quickly help requests are being resolved. Here 
 * Include minimum time, maximum time, and average time
 * Show how we are improving on the average time
 
+# Data Processing
+We will employ pandas DataFrames and Python dictionaries to structure and manipulate the fetched data:
+* Dictionaries: Store aggregated counts as key-value pairs (e.g., date-count mappings).
+* DataFrames: Convert dictionaries to pandas DataFrames for advanced data manipulation.
+* Data Cleaning: Implement data validation and cleaning procedures to ensure accuracy (e.g., remove duplicates, handle missing country/region data).
+
 
