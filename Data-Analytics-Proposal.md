@@ -2,7 +2,7 @@
 # Introduction
 
 ## Purpose
-The purpose of this document is to give an overview of the required metrics that we will be analyzing and visualizing as part of the Trend Analysis for Saayam functionality task. This includes tracking the activities of beneficiaries, volunteers, voluntary organizations, and donors over periods of time or in terms of geographical location.
+The purpose of this document is to give an overview of the required metrics that we will be analyzing and visualizing as part of the Trend Analysis for Saayam functionality task. This includes tracking the activities of beneficiaries, volunteers, voluntary organizations, and donors over periods of time or in terms of geographical location. It also discusses data fetching methodology.
 
 # Beneficiaries
 Beneficiaries are the people who receive help from Saayam for All volunteers.
