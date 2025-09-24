@@ -4,10 +4,6 @@
 ## Purpose
 The purpose of this document is to give an overview of the required metrics that we will be analyzing and visualizing as part of the Trend Analysis for Saayam functionality task. This includes tracking the activities of beneficiaries, volunteers, voluntary organizations, and donors over periods of time or in terms of geographical location.
 
-# Data Fetching Strategy
-Database Architecture
-We will utilize SQL queries to extract data from our RDBMS database, ensuring secure connections through proper authentication credentials. The data extraction process will focus on aggregating user activities across specified time ranges.
-
 # Beneficiaries
 Beneficiaries are the people who receive help from Saayam for All volunteers.
 ## Metrics to be Tracked:
@@ -48,6 +44,10 @@ We will use KPI's to analyze how quickly help requests are being resolved. Here 
 * Determine how fast we are resolving a help request
 * Include minimum time, maximum time, and average time
 * Show how we are improving on the average time
+
+# Data Fetching Strategy
+Database Architecture
+We will utilize SQL queries to extract data from our RDBMS database, ensuring secure connections through proper authentication credentials. The data extraction process will focus on aggregating user activities across specified time ranges.
 
 # Data Processing
 We will employ pandas DataFrames and Python dictionaries to structure and manipulate the fetched data:
