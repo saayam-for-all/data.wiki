@@ -23,7 +23,7 @@ Volunteers carry out help requests for Saayam for All and we will be aggregating
 * User Count: Count the number of Saayam users in the past 7 days, month, year or custom range
 * User Geographical Distribution: Break down the number of Saayam users by country and region
 
-# Voluntary Organizations
+# Organizations {For Profit, Non Profit}
 * Count the numbers of volunteers categorized by organization
 
 # Donors
