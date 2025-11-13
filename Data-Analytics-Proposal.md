@@ -5,13 +5,18 @@
 The purpose of this document is to give an overview of the required metrics that we will be analyzing and visualizing as part of the Trend Analysis for Saayam functionality task. This includes tracking the activities of beneficiaries, volunteers, voluntary organizations, and donors over periods of time or in terms of geographical location. It also discusses data fetching methodology.
 
 # Requests
+Requests are the total number of all help requests we receive on Saayam for All.
+## Metrics to be tracked:
+* Help Request Count: Track the total number of help requests in the past 7 days, month, year or custom range.
+* Category Count : Track the number of help requests by category.
+* Geographical Distribution: Track the number of help requests by country or region.
 
 # Beneficiaries
 Beneficiaries are the people who receive help from Saayam for All volunteers.
 ## Metrics to be Tracked:
-* Help Request Count: Track the number of help requests in the past 7 days, month, year or custom range
-* Geographical Distribution: Break down the number of help requests by country or region.
-* Category Count: Track the number of help requests by category
+* Help Request Count: Track the number of help requests from the beneficiary in the past 7 days, month, year or custom range
+*// Geographical Distribution: Break down the number of help requests by country or region. (?)
+*// Category Count: Track the number of help requests by category (?)
 * Beneficiary Count: Track the number of beneficiaries in the past 7 days, month, year or custom range
 * Geographical Distribution: Break down the number of beneficiaries by country and region
 
