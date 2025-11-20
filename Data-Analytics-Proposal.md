@@ -14,9 +14,6 @@ Requests are the total number of all help requests we receive on Saayam for All.
 # Beneficiaries
 Beneficiaries are the people who receive help from Saayam for All volunteers.
 ## Metrics to be Tracked:
-* Help Request Count: Track the number of help requests from the beneficiary in the past 7 days, month, year or custom range
-*// Geographical Distribution: Break down the number of help requests by country or region. (?)
-*// Category Count: Track the number of help requests by category (?)
 * Beneficiary Count: Track the number of beneficiaries in the past 7 days, month, year or custom range
 * Geographical Distribution: Break down the number of beneficiaries by country and region
 
