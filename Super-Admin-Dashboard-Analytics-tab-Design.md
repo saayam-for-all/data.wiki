@@ -5,7 +5,7 @@
                      2. Track the number of help requests by category and region.
 2. **KPI for resolving request** :   1. Average Resolution Time by Category
                                      2. Number of Requests Resolved, unresolved and in-progress 
-3.** Beneficiaries**: 1. Track the number of beneficiaries in the past 7 days, month, year or custom range.
+3. ** Beneficiaries** : 1. Track the number of beneficiaries in the past 7 days, month, year or custom range.
                       2. Break down the number of beneficiaries by country and region.
 4. **Volunteers**: 1. Track the number of volunteers in the past 7 days, month, year or custom range
                    2. Break down the number of volunteers by country and region
