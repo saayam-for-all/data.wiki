@@ -11,7 +11,8 @@
      It contains below visuals per category 
 
      1. **Requests** :    1. Track the total number of help requests in the past 7 days, month, year or custom range.
-                     2. Track the number of help requests by category and region.
+
+                          2. Track the number of help requests by category and region.
      2. **KPI for resolving request** :   1. Average Resolution Time by Category
 
                                      2. Number of Requests Resolved, unresolved and in-progress 
