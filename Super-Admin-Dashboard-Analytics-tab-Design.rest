@@ -5,23 +5,20 @@
     There are 3 tabs under the Analytics.
 
     1. Infrastructure
-
     2. Application Analytics
-
     3. Google Analytics
 
 **1. Application Analytics:**
      It contains the visuals below per category 
-
      1. Requests:    
-•	Track the total number of help requests in the past 7 days, month, year or custom range.          
-•	Track the number of help requests by category and region.
+* Track the total number of help requests in the past 7 days, month, year or custom range.          
+* Track the number of help requests by category and region.
     2. KPI for resolving request:   
-•	Average Resolution Time by Category.
-•	Number of Requests Resolved, unresolved and in-progress. 
+	* Average Resolution Time by Category.
+* 	Number of Requests Resolved, unresolved and in-progress. 
     3. Beneficiaries: 
-•	Track the number of beneficiaries in the past 7 days, month, year or custom range.
-•	Break down the number of beneficiaries by country and region.
+	* Track the number of beneficiaries in the past 7 days, month, year or custom range.
+     * 	Break down the number of beneficiaries by country and region.
      4. Volunteers: 
 •	Track the number of volunteers in the past 7 days, month, year or custom range.
 •	Break down the number of volunteers by country and region.
