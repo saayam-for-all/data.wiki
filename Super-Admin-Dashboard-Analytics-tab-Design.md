@@ -1,13 +1,13 @@
-*Purpose*
+# Purpose
     The purpose of this document is to give an overview of the required visuals that we will be analyzing as part of the Super Admin Dashboard for Saayam functionality task. This includes tracking the activities of beneficiaries, volunteers, voluntary organizations, and donors over periods of time or in terms of geographical location.
 
- *Introduction*
+  ## Introduction:
     There are 3 tabs under the Analytics.
     1. Infrastructure
     2. Application Analytics
     3. Google Analytics
 
-    1. Application Analytics:
+ ### Application Analytics:
         It contains below visuals below per category 
 
      1. Requests:    
