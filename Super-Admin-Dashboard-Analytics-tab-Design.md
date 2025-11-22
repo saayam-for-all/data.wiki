@@ -3,8 +3,11 @@ Purpose
 
  Introduction
     There are 3 tabs under the Analytics.
+
     1. Infrastructure
+
     2. Application Analytics
+
     3. Google Analytics
 
 1. Application Analytics:
