@@ -16,8 +16,6 @@ Beneficiaries are the people who receive help from Saayam for All volunteers.
 ## Metrics to be Tracked:
 * Beneficiary Count: Track the number of beneficiaries in the past 7 days, month, year or custom range
 * Geographical Distribution: Break down the number of beneficiaries by country and region
-## Visualizations:
-* A visualization scheme similar to requests can be used for beneficiaries.
 
 # Volunteers
 Volunteers carry out help requests for Saayam for All and we will be aggregating data to perform analysis on their activities.
@@ -26,8 +24,6 @@ Volunteers carry out help requests for Saayam for All and we will be aggregating
 * Geographical Distribution: Break down the number of volunteers by country and region
 * User Count: Count the number of Saayam users in the past 7 days, month, year or custom range
 * User Geographical Distribution: Break down the number of Saayam users by country and region
-## Visualizations:
-* A visualization scheme similar to requests can be used for volunteers.
 
 # Organizations {For Profit, Non Profit}
 * Count the numbers of volunteers categorized by organization
