@@ -8,7 +8,7 @@ The purpose of this document is to give an overview of the required metrics that
 Requests are the total number of all help requests we receive on Saayam for All.
 ## Metrics to be tracked:
 * Help Request Count: Track the total number of help requests in the past 7 days, month, year or custom range.
-* Category Count : Track the number of help requests by category.
+* Category Count: Track the number of help requests by category.
 * Geographical Distribution: Track the number of help requests by country or region.
 
 # Beneficiaries
@@ -16,6 +16,8 @@ Beneficiaries are the people who receive help from Saayam for All volunteers.
 ## Metrics to be Tracked:
 * Beneficiary Count: Track the number of beneficiaries in the past 7 days, month, year or custom range
 * Geographical Distribution: Break down the number of beneficiaries by country and region
+## Visualizations:
+* A visualization scheme similar to requests can be used for beneficiaries.
 
 # Volunteers
 Volunteers carry out help requests for Saayam for All and we will be aggregating data to perform analysis on their activities.
@@ -24,6 +26,8 @@ Volunteers carry out help requests for Saayam for All and we will be aggregating
 * Geographical Distribution: Break down the number of volunteers by country and region
 * User Count: Count the number of Saayam users in the past 7 days, month, year or custom range
 * User Geographical Distribution: Break down the number of Saayam users by country and region
+## Visualizations:
+* A visualization scheme similar to requests can be used for volunteers.
 
 # Organizations {For Profit, Non Profit}
 * Count the numbers of volunteers categorized by organization
@@ -58,5 +62,22 @@ We will employ pandas DataFrames and Python dictionaries to structure and manipu
 * Dictionaries: Store aggregated counts as key-value pairs (e.g., date-count mappings).
 * DataFrames: Convert dictionaries to pandas DataFrames for advanced data manipulation.
 * Data Cleaning: Implement data validation and cleaning procedures to ensure accuracy (e.g., remove duplicates, handle missing country/region data).
+
+## Visualization Framework:
+# Temporal Data Visualization:
+* Line Charts: Line charts can be used to display trends of request/user count over time.
+* Area Charts: Highlight cumulative engagement.
+* Time Series Plots: Display detailed temporal patterns with trend lines.
+
+# Geographical Data Visualization:
+* Regional Pie Charts: Pie charts can be used to show percentages of a whole. Therefore, regional pie charts can be used to show geographical distribution of users by country/region.
+* Bar Charts: Bar charts can be used to analyze a distribution of categorical data. Therefore, this can be used for visualizing counts by request category and by geographical location.
+* World Map Visualizations: Show global distribution with color-coded intensity.
+
+# Dashboard Summary Visualizations:
+* KPI Cards: Display key donor/request metrics with trend indicators and percentage changes.
+* Progress Bars: Track progress toward donor recruitment or fundraising goals.
+* Sparklines: Show mini trend lines within summary cards.
+
 
 
