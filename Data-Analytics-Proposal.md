@@ -63,18 +63,18 @@ We will employ pandas DataFrames and Python dictionaries to structure and manipu
 * DataFrames: Convert dictionaries to pandas DataFrames for advanced data manipulation.
 * Data Cleaning: Implement data validation and cleaning procedures to ensure accuracy (e.g., remove duplicates, handle missing country/region data).
 
-## Visualization Framework:
-# Temporal Data Visualization:
+# Visualization Framework:
+## Temporal Data Visualization:
 * Line Charts: Line charts can be used to display trends of request/user count over time.
 * Area Charts: Highlight cumulative engagement.
 * Time Series Plots: Display detailed temporal patterns with trend lines.
 
-# Geographical Data Visualization:
+## Geographical Data Visualization:
 * Regional Pie Charts: Pie charts can be used to show percentages of a whole. Therefore, regional pie charts can be used to show geographical distribution of users by country/region.
 * Bar Charts: Bar charts can be used to analyze a distribution of categorical data. Therefore, this can be used for visualizing counts by request category and by geographical location.
 * World Map Visualizations: Show global distribution with color-coded intensity.
 
-# Dashboard Summary Visualizations:
+## Dashboard Summary Visualizations:
 * KPI Cards: Display key donor/request metrics with trend indicators and percentage changes.
 * Progress Bars: Track progress toward donor recruitment or fundraising goals.
 * Sparklines: Show mini trend lines within summary cards.
