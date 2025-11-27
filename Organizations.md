@@ -1,0 +1,1 @@
+Saayam For All organization collaborates with all non profit Organizations (NGOs). It also collaborates and competes with for profit organizations. When individual volunteers cannot resolve the help requests from the beneficiaries, we fallback on organizations. We play a matchmaking role between the beneficiaries and organizations.
