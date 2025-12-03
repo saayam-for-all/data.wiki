@@ -7,6 +7,77 @@
     2. Application Analytics
     3. Google Analytics
 
+
+# Infrastructure Analytics
+
+## Purpose  
+Under this dashboard tab, we perform the following main activities to monitor and analyze the health of our AWS-based application using **AWS CloudWatch**.
+
+## 1. Monitor All Essential AWS Services  
+We use AWS CloudWatch to monitor all important AWS services used by the application in real time. This includes:
+
+- API Gateway  
+- AWS Lambda  
+- AWS Cognito  
+- Database services (RDS / DynamoDB)  
+- Messaging services (SQS / SNS)  
+- Other supporting AWS components  
+
+CloudWatch continuously collects performance and health metrics from these services.
+
+
+## 2. Check for Errors and Warnings  
+From CloudWatch metrics and logs, we continuously track:
+
+- Service errors  
+- Failures and exceptions  
+- Throttling issues  
+- High latency warnings  
+- Resource over-utilization warnings  
+
+These errors and warnings help us detect issues early and avoid application downtime.
+
+
+## 3. Arrange Services on Priority Basis  
+All monitored services are automatically arranged based on priority level depending on:
+
+- Error rate  
+- Latency compared to SLA  
+- Number of warnings  
+- Business impact of the service  
+
+### Priority Levels
+- Critical  
+- High  
+- Medium  
+- Low  
+
+
+## 4. Count Overall Performance of Each Service  
+This provides a complete picture of how each service is performing. For every AWS service, we calculate and display:
+
+- Total number of requests  
+- Success rate  
+- Error rate  
+- Average and p95 latency  
+- Availability percentage  
+
+
+
+## 5. Use Appropriate Visualizations to Showcase Data  
+All monitoring data is displayed using clear and meaningful visualizations, such as:
+
+- KPI cards for total requests, errors, and latency  
+- Priority-based service health tables  
+- Error & warning trend charts  
+- Performance and traffic trend line charts  
+
+### These visualizations help us to:
+- Quickly understand overall system health  
+- Detect problems visually  
+- Support fast and effective decision-making  
+
+
  ### Application Analytics:
         It contains below visuals below per category 
 
