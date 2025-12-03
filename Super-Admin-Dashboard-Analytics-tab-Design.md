@@ -11,7 +11,7 @@
 ## Infrastructure Analytics: 
 
 Purpose:
-Under this dashboard tab, we perform the following main activities to monitor and analyze the health of our AWS-based application using AWS CloudWatch.
+ Under this dashboard tab, we perform the following main activities to monitor and analyze the health of our AWS-based application using AWS CloudWatch.
 
 1. Monitor All Essential AWS Services:
 - We use AWS CloudWatch to monitor all important AWS services used by the application in real time.
