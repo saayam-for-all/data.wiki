@@ -10,10 +10,10 @@
 
 # Infrastructure Analytics
 
-## Purpose  
+Purpose  
 Under this dashboard tab, we perform the following main activities to monitor and analyze the health of our AWS-based application using **AWS CloudWatch**.
 
-## 1. Monitor All Essential AWS Services  
+1. Monitor All Essential AWS Services  
 We use AWS CloudWatch to monitor all important AWS services used by the application in real time. This includes:
 
 - API Gateway  
@@ -25,7 +25,7 @@ We use AWS CloudWatch to monitor all important AWS services used by the applicat
 
 CloudWatch continuously collects performance and health metrics from these services.
 
-## 2. Check for Errors and Warnings  
+2. Check for Errors and Warnings  
 From CloudWatch metrics and logs, we continuously track:
 
 - Service errors  
@@ -36,7 +36,7 @@ From CloudWatch metrics and logs, we continuously track:
 
 These errors and warnings help us detect issues early and avoid application downtime.
 
-## 3. Arrange Services on Priority Basis  
+3. Arrange Services on Priority Basis  
 All monitored services are automatically arranged based on priority level depending on:
 
 - Error rate  
@@ -50,7 +50,7 @@ Priority Levels
 - Medium  
 - Low  
 
-## 4. Count Overall Performance of Each Service  
+4. Count Overall Performance of Each Service  
 This provides a complete picture of how each service is performing. For every AWS service, we calculate and display:
 
 - Total number of requests  
@@ -59,7 +59,7 @@ This provides a complete picture of how each service is performing. For every AW
 - Average and p95 latency  
 - Availability percentage  
 
-## 5. Use Appropriate Visualizations to Showcase Data  
+5. Use Appropriate Visualizations to Showcase Data  
 All monitoring data is displayed using clear and meaningful visualizations, such as:
 
 - KPI cards for total requests, errors, and latency  
