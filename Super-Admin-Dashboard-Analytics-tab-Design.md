@@ -42,9 +42,9 @@ All monitored services are automatically arranged based on priority level depend
 - Error rate  
 - Latency compared to SLA  
 - Number of warnings  
-- Business impact of the service  
-
-### Priority Levels
+- Business impact of the service
+  
+Priority Levels
 - Critical  
 - High  
 - Medium  
@@ -67,7 +67,7 @@ All monitoring data is displayed using clear and meaningful visualizations, such
 - Error & warning trend charts  
 - Performance and traffic trend line charts  
 
-### These visualizations help us to:
+ These visualizations help us to:
 - Quickly understand overall system health  
 - Detect problems visually  
 - Support fast and effective decision-making  
