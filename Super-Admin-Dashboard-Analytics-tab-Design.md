@@ -8,7 +8,7 @@
     3. Google Analytics
 
 
-### Infrastructure Analytics: 
+## Infrastructure Analytics: 
 
 Purpose:
 Under this dashboard tab, we perform the following main activities to monitor and analyze the health of our AWS-based application using AWS CloudWatch.
