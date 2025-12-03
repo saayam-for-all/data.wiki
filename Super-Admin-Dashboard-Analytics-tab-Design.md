@@ -25,7 +25,6 @@ We use AWS CloudWatch to monitor all important AWS services used by the applicat
 
 CloudWatch continuously collects performance and health metrics from these services.
 
-
 ## 2. Check for Errors and Warnings  
 From CloudWatch metrics and logs, we continuously track:
 
@@ -36,7 +35,6 @@ From CloudWatch metrics and logs, we continuously track:
 - Resource over-utilization warnings  
 
 These errors and warnings help us detect issues early and avoid application downtime.
-
 
 ## 3. Arrange Services on Priority Basis  
 All monitored services are automatically arranged based on priority level depending on:
@@ -52,7 +50,6 @@ All monitored services are automatically arranged based on priority level depend
 - Medium  
 - Low  
 
-
 ## 4. Count Overall Performance of Each Service  
 This provides a complete picture of how each service is performing. For every AWS service, we calculate and display:
 
@@ -61,8 +58,6 @@ This provides a complete picture of how each service is performing. For every AW
 - Error rate  
 - Average and p95 latency  
 - Availability percentage  
-
-
 
 ## 5. Use Appropriate Visualizations to Showcase Data  
 All monitoring data is displayed using clear and meaningful visualizations, such as:
