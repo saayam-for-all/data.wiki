@@ -90,5 +90,26 @@
       •	Track active donors over 7 days, month, year, or custom date range based on the country or region.
       •	Calculate the average donation amount per donor across selected periods.
 
+### Google Analytics :
+Google Analytics (GA4) is used in the Saayam application to track and analyze user interactions across the web app. It helps the team understand how users access and use the platform, without collecting any personal or sensitive information.
 
+For Saayam, Google Analytics enables tracking of:
+
+1. Page views across dashboards and modules
+
+2. User actions such as link clicks, button clicks, and form interactions
+
+3. Traffic sources (how users reach the app)
+
+4. Basic usage trends (new vs returning users, device type, location at a high level)
+
+This data supports:
+
+1. Monitoring overall app usage
+
+2. Identifying popular features and drop-off points
+
+3. Improving user experience and navigation
+
+4. Making data-driven decisions during MVP and post-MVP phases
 
