@@ -92,6 +92,7 @@
 
 ### Google Analytics :
 Google Analytics (GA4) is used in the Saayam application to track and analyze user interactions across the web app. It helps the team understand how users access and use the platform, without collecting any personal or sensitive information.
+
 We are going to create a hyperlink under the google analytics which can track following things :
 
 1. Page views across dashboards and modules
