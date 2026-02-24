@@ -265,3 +265,73 @@ Mohammed Sohail Shaik & Vishwa Patel
 
 ---
 
+<details>
+
+<summary>Meeting - 02/24/2026</summary>
+
+### Date & Time:
+- 02/24/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
+
+### Attendees:
+- Ruthwik Dhaipulle
+- Ram Kumar Ramasamy
+- Syeda Sandbar Asna
+- Janhavi Chavan
+- Nitesh Adla
+- Neharika Rangineni
+- Shirsendu Maiti
+- Leon Correia
+- Anup Balasaheb Pote
+- Rohini Patturaja
+- Hamsa Ramachandran
+- Vignesh Sridhar
+- Akanksha Boga
+- Anusha Jaganath Poojary
+
+### Topics Discussed:
+
+- Discussed database restructuring. Identified unnecessary and irrelevant columns. Government-related information fields are required. Organization table needs restructuring and proper validation when users enter organization details.
+
+- Reviewed ERD diagram and discussed need for finalized DB schema representation by Thursday.
+
+- Discussed concerns around LLM hallucinations and reliability. Current app heavily depends on LLM and is displaying mock data.
+
+- Saquib demonstrated smaller API-based scraping automation. Three automations have been scraped so far. Discussed populating database using scraped API data instead of relying on LLM for factual organization data.
+
+- Discussed application flow issues. Current task flow is not smooth. Need to ensure relevant organizations are shown when a user requests help.
+
+- Introduction of Data Analytics tasks for new volunteers.
+
+- GitHub Updates:
+  - Issue #91 – Active
+  - Issue #92 – Closed
+  - Issue #93 – Closed
+  - Two new beginner tasks introduced.
+
+### Challenges/Blockers:
+
+- Over-reliance on LLM due to lack of registered organizations.
+- Mock data still active in application.
+- External identity provider ownership unclear.
+
+### Action Item:
+
+- Restructure and clean up database schema.
+- Redesign and finalize Organization table structure.
+- Finalize DB schema representation by Thursday.
+- Update/revise ERD diagram.
+- Clarify ownership of external identity provider.
+- Integrate Lambda function to replace mock data.
+- Implement Lambda to:
+  - Take user description and subject as input.
+  - Classify into category and subcategory.
+  - Query database and return relevant organizations.
+- Populate database using scraped API data.
+- Reduce dependency on LLM for factual organization data.
+
+</details>
+
+---
