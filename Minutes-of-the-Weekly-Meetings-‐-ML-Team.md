@@ -334,3 +334,56 @@ Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
 
 </details>
 
+<details>
+
+<summary>Meeting - 03/03/2026</summary>
+
+### Date & Time:
+- 03/03/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
+
+### Attendees:
+- Ruthwik Dhaipulle
+- Janhavi Chavan
+- Saquib
+- Sugandha Agrawal
+- Adhiraj Deshpande
+- Anagha Navale
+- Dheeraj Nandyala
+- Keerthana Pulivarthi
+- Leon Correia
+- Nitish Adla
+- Pallavi Pareek
+- Sana Desai
+- Shirsendu Maiti
+- Srilaxmi
+- Vamsi Sai Garapati
+
+### Topics Discussed:
+
+- Saquib confirmed code has been pushed to the main branch under SIAM org equator, containing a Lambda function for Task #99.
+
+- Reviewed and updated Kanban board with current task assignments.
+
+- Discussed Zoom meeting limits and rejoining procedure — participants can use the same link to rejoin after the 40-minute limit.
+
+- Informal discussion on job searching and interview experiences. Prachi and Saquib shared challenges with getting calls due to career gaps.
+
+- Sugandha advised the team on working with job consultancies — recommended seeking genuine firms like Mom Project, cautioning against fake resume services. Emphasized that legitimate consultancies may start with lower-paying roles but provide authentic career growth and confidence.
+
+### Challenges/Blockers:
+
+- Saquib noted reduced activity due to job rejections.
+- Prachi facing difficulties in job search due to career gap.
+- Risk of fake consultancies misrepresenting resumes, leading to job loss and loss of confidence.
+
+### Action Item:
+
+- Sugandha: Ping Saquib, Prachi, and Sana for a follow-up meeting on Monday at 1:00PM and send a reminder.
+
+</details>
+
+---
+
