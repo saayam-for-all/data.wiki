@@ -390,3 +390,73 @@ Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
 
 ---
 
+<details>
+
+<summary>Meeting - 03/10/2026</summary>
+
+### Date & Time:
+- 03/10/2026 | 01:00PM PST
+
+### Meeting Lead:
+Prachi Deshpande & Saquib & Sana Desai
+
+### Attendees:
+- Ruthwik Dhaipulle
+- Janhavi Chavan
+- Saquib
+- Anup Balasaheb Pote
+- Anusha Dusakanti
+- Bhumika Atluri
+- Ekta Shukla
+- Hamsa Ramachandran
+- Harshini Anubrolu
+- Keerthana
+- Leon Correia
+- Nitish Adla
+- Prachi Deshpande
+- Prasanth Kandikatla
+- Priyanka Settipalli
+- Ram Kumar Ramasamy Pandiaraj
+- Sagarika Patha
+- Sai Deekshith Mamillapalli
+- Sana Desai
+- Shirsendu Maiti
+- Srilaxmi
+- Tiyasa Saha
+- Vamsi Sai Garapati
+- Vighnesh Sridhar
+
+### Topics Discussed:
+
+- Introduced new volunteers to the data team's responsibilities and the Saayam For All platform.
+
+- Walked through the Kanban board and reviewed active data tasks.
+
+- Task #103 assignees have formed a group and are just starting out; checked out the task and are working to understand it. Assignees currently working individually.
+
+- Walked through Tasks #103 and #104 in detail with the team.
+
+- Task #100 update: currently in progress.
+
+- Task #74: Anusha was recently assigned and had questions on how to start. Advised to begin by creating synthetic data locally.
+
+- Task #76: In progress. Team needs to create dummy data to proceed with the task.
+
+- Discussed that some volunteers have not yet received GitHub access.
+
+### Challenges/Blockers:
+
+- Task #103 assignees working individually with no coordination yet.
+- Anusha needs guidance on starting Task #74.
+- Some volunteers still pending GitHub access.
+
+### Action Item:
+
+- Task #103 assignees: Begin coordinating as a group and work toward understanding the task requirements.
+- Anusha: Start Task #74 by creating synthetic data locally.
+- Task #76 assignees: Create dummy data to unblock progress on the task.
+- Janhavi & Ruthwik: Follow up on pending GitHub access for volunteers who haven't received it yet.
+
+</details>
+
+---
