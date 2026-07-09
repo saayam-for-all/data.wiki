@@ -388,7 +388,6 @@ Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
 </details>
 
 ---
-
 <details>
 
 <summary>Meeting - 03/10/2026</summary>
@@ -457,145 +456,136 @@ Prachi Deshpande & Saquib & Sana Desai
 - Janhavi & Ruthwik: Follow up on pending GitHub access for volunteers who haven't received it yet.
 
 </details>
+
 ---
 
-<details><summary>Meeting - 03/31/2026</summary>
-Date & Time:
-03/31/2026 | 01:00PM PST
+<details>
 
-Meeting Lead:
+<summary>Meeting - 03/31/2026</summary>
+
+### Date & Time:
+- 03/31/2026 | 01:00PM PST
+
+### Meeting Lead:
 Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
 
-Attendees:
-Ameya Shah
+### Attendees:
+- Ameya Shah
+- Hemin miyan
+- Keerthana
+- Lalith Kumar Dabilpuram
+- Lalithya
+- Leon Correia
+- Lokesh m Saroj
+- Manish Patturu
+- Naman Sreyas
+- Nandani Shukla
+- Neharika Rangineni
+- Nitish Adla
+- Ram Kumar Ramasamy Pandiaraj
+- Saaketh Ramachandra Puligadda
+- Sagarika Patha
+- Sana Desai
+- Sanskriti Chavanke
+- Shirsendu Maiti
+- Sindhu Bhargavi Gajulapalli
+- Srilaxmi
+- Sugandha Agrawal
+- Swapna
+- Uday Kiran Dasari
+- Vaishnavi
+- Vighnesh Sridhar
+- Vishnu Rohit Pulipaka
 
-Hemin miyan
+### Topics Discussed:
 
-Keerthana
+- Trying to create mock data for something to work on to later create data architecture.
 
-Lalith Kumar Dabilpuram
+- Later will have different analytics tasks.
 
-Lalithya
+- Current focus is on mock data and consistency.
 
-Leon Correia
+- To eventually use this data.
 
-Lokesh m Saroj
+- Most tasks are on data creation for mock data.
 
-Manish Patturu
+- Task #100: Anup and Ramu are working on it. Debating whose work to merge into main branch. Will help give idea into org.
 
-Naman Sreyas
+- Task #114: Aditi did not attend meeting.
 
-Nandani Shukla
+- Task #118: Sagarika worked on it. Swayan Sahoo, Emmanuel Ujuware, Priyanka Rao, Trikotesh, Y-preethi (informed beforehand), Ramakrishna Gali, Sahil Khandelwal, Rohit magnati did not attend.
 
-Neharika Rangineni
+- Task #119: Syeda asked about volunteer ratings and resolve requests. Saquib clarified that volunteer rating is based on requests. Syeda asked if ratings exist for completed requests and Saquib said yes as else it would be null. Syeda said it would be done in a day or two.
 
-Nitish Adla
+- Task #120: Keerthana got open issue yesterday, going through input files before starting. She will contact other task assignees to work on it. Anusha working on first table request. Sindhu did not attend. Srikar Lakkimsetti did not attend. Ujwala Pampas did not attend. Gkswapna wrote script but checking output DB if dependency data will be there or not. Asked question about which data needs to be used for categories. Saquib clarified that you cannot create data for categories. Konduru Harshita did not attend.
 
-Ram Kumar Ramasamy Pandiaraj
+- Task #121: Abhishek worked on this issue. Used faker library to create data. Created d-suite table. Asked question about what type of message to display in notification table. BhvniKirn, Gyashaswi, PallaviP31, Ashrith-25 did not attend. Sahil Mane couldn't find users table in main repo so used user-skills table to get IDs. Vishnu had issues with notification schema will make an update in two days.
 
-Saaketh Ramachandra Puligadda
+- Gauri has doubt regarding Task #103: Do we need to update individually also as Nitesh has updated? Saquib said to push to own branch and not to push it - to get experience with lambda functions.
 
-Sagarika Patha
+### Action Item:
 
-Sana Desai
+- Task #100: Anup and Ramu to finalize whose work to merge into main branch.
 
-Sanskriti Chavanke
+- Task #119: Syeda to complete volunteer ratings and resolve requests in a day or two.
 
-Shirsendu Maiti
+- Task #120: Keerthana to contact other task assignees and start working. Gkswapna to clarify data requirements for categories.
 
-Sindhu Bhargavi Gajulapalli
+- Task #121: Vishnu to make update on notification schema in two days. Sahil Mane to use user-skills table for IDs.
 
-Srilaxmi
-
-Sugandha Agrawal
-
-Swapna
-
-Uday Kiran Dasari
-
-Vaishnavi
-
-Vighnesh Sridhar
-
-Vishnu Rohit Pulipaka
-
-Topics Discussed:
-Trying to create mock data for something to work on to later create data architecture.
-
-Later will have different analytics tasks.
-
-Current focus is on mock data and consistency.
-
-To eventually use this data.
-
-Most tasks are on data creation for mock data.
-
-Task #100: Anup and Ramu are working on it. Debating whose work to merge into main branch. Will help give idea into org.
-
-Task #114: Aditi did not attend meeting.
-
-Task #118: Sagarika worked on it. Swayan Sahoo, Emmanuel Ujuware, Priyanka Rao, Trikotesh, Y-preethi (informed beforehand), Ramakrishna Gali, Sahil Khandelwal, Rohit magnati did not attend.
-
-Task #119: Syeda asked about volunteer ratings and resolve requests. Saquib clarified that volunteer rating is based on requests. Syeda asked if ratings exist for completed requests and Saquib said yes as else it would be null. Syeda said it would be done in a day or two.
-
-Task #120: Keerthana got open issue yesterday, going through input files before starting. She will contact other task assignees to work on it. Anusha working on first table request. Sindhu did not attend. Srikar Lakkimsetti did not attend. Ujwala Pampas did not attend. Gkswapna wrote script but checking output DB if dependency data will be there or not. Asked question about which data needs to be used for categories. Saquib clarified that you cannot create data for categories. Konduru Harshita did not attend.
-
-Task #121: Abhishek worked on this issue. Used faker library to create data. Created d-suite table. Asked question about what type of message to display in notification table. BhvniKirn, Gyashaswi, PallaviP31, Ashrith-25 did not attend. Sahil Mane couldn't find users table in main repo so used user-skills table to get IDs. Vishnu had issues with notification schema will make an update in two days.
-
-Gauri has doubt regarding Task #103: Do we need to update individually also as Nitesh has updated? Saquib said to push to own branch and not to push it - to get experience with lambda functions.
-
-Action Item:
-Task #100: Anup and Ramu to finalize whose work to merge into main branch.
-
-Task #119: Syeda to complete volunteer ratings and resolve requests in a day or two.
-
-Task #120: Keerthana to contact other task assignees and start working. Gkswapna to clarify data requirements for categories.
-
-Task #121: Vishnu to make update on notification schema in two days. Sahil Mane to use user-skills table for IDs.
-
-Task #103: Gauri to push to own branch for lambda function experience.
-</details>
----
-<details><summary>Meeting - 04/07/2026</summary>
-Date & Time:
-04/07/2026 | 01:00PM PST
-
-Meeting Lead:
-Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
-
-Topics Discussed:
-Task 100: Nitesh Adla submitted a PR.
-
-Task 103: Dhruv just got assigned. Understanding the task by EOD. Syeda Sandbar Asna moved on. Nitesh submitted a PR. Nitesh Adla, GauriPrakash, Saivignesh (not present).
-
-Task 104: Extension of Task 103.
-
-Task 114: Anusha worked on Task 114. Task needs to be edited to mention how many records are needed.
-
-Task 118: Manish got assigned last week. Went through existing branches on the task. Trying to understand the tables. Started with few utility functions. Will get done by end of week. Nitish Adla not in meeting. Swayan not in meeting. Emmax not in meeting. Harshini not in meeting. Sagarika 118 not in meeting. Shirsendu messaged - question about script and which branch to push.
-
-Task 117: Srilaxmi almost done with Task 117. SumaSanjana12 not here. Jeevan banish not in meeting. Trikotesh not in meeting.
-
-Task 119: Gairamakrishna not in meeting. Hamsa Ramachandran raised a PR. Prachi said status can be read or unread. Rohit surya not in meeting.
-
-Task 120: Slakkimsetty. Ujwala not in meeting. Gk swapma - mock data - working on. Working on it. Harini posted PR. Kondurharshita not in meeting.
-
-Task 121: Abhibadola submitted PR. Akanksha Bhupatiraju not in meeting. Bhavani Kiran Kukunoor not in meeting. Lalithya Datavizz31 not in meeting. Gyashaswi Gurram not in meeting. Pallavi Pareek in meeting. Ashrith-25 not in meeting. Venkata naga sai vishnu pulikapa need to update PR - format this like: Reduce dependency on LLM for factual organization data.
-
-Vamsi Sai Garapati: Update - worked on task. Published branch - hasn't registered PR. Push code once we have proper.
-
-Action Item:
-Task #103: Dhruv to understand the task by EOD. Nitesh and GauriPrakash to continue coordination. Saivignesh to catch up.
-
-Task #114: Anusha to update task description to specify how many records are needed.
-
-Task #118: Manish to complete by end of week. Shirsendu to confirm which script and branch to push code to.
-
-Task #120: GK Swapma to continue working on mock data. Harini's PR to be reviewed.
-
-Task #121: Venkata to update PR with format: "Reduce dependency on LLM for factual organization data."
-
-Vamsi Sai Garapati: Push code to branch and register PR once proper.
+- Task #103: Gauri to push to own branch for lambda function experience.
 
 </details>
 
+---
+
+<details>
+
+<summary>Meeting - 04/07/2026</summary>
+
+### Date & Time:
+- 04/07/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
+
+### Attendees:
+- Attendees list not available in notes
+
+### Topics Discussed:
+
+- Task 100: Nitesh Adla submitted a PR.
+
+- Task 103: Dhruv just got assigned. Understanding the task by EOD. Syeda Sandbar Asna moved on. Nitesh submitted a PR. Nitesh Adla, GauriPrakash, Saivignesh (not present).
+
+- Task 104: Extension of Task 103.
+
+- Task 114: Anusha worked on Task 114. Task needs to be edited to mention how many records are needed.
+
+- Task 118: Manish got assigned last week. Went through existing branches on the task. Trying to understand the tables. Started with few utility functions. Will get done by end of week. Nitish Adla not in meeting. Swayan not in meeting. Emmax not in meeting. Harshini not in meeting. Sagarika 118 not in meeting. Shirsendu messaged - question about script and which branch to push.
+
+- Task 117: Srilaxmi almost done with Task 117. SumaSanjana12 not here. Jeevan banish not in meeting. Trikotesh not in meeting.
+
+- Task 119: Gairamakrishna not in meeting. Hamsa Ramachandran raised a PR. Prachi said status can be read or unread. Rohit surya not in meeting.
+
+- Task 120: Slakkimsetty. Ujwala not in meeting. Gk swapma - mock data - working on. Working on it. Harini posted PR. Kondurharshita not in meeting.
+
+- Task 121: Abhibadola submitted PR. Akanksha Bhupatiraju not in meeting. Bhavani Kiran Kukunoor not in meeting. Lalithya Datavizz31 not in meeting. Gyashaswi Gurram not in meeting. Pallavi Pareek in meeting. Ashrith-25 not in meeting. Venkata naga sai vishnu pulikapa need to update PR - format this like: Reduce dependency on LLM for factual organization data.
+
+- Vamsi Sai Garapati: Update - worked on task. Published branch - hasn't registered PR. Push code once we have proper.
+
+### Action Item:
+
+- Task #103: Dhruv to understand the task by EOD. Nitesh and GauriPrakash to continue coordination. Saivignesh to catch up.
+
+- Task #114: Anusha to update task description to specify how many records are needed.
+
+- Task #118: Manish to complete by end of week. Shirsendu to confirm which script and branch to push code to.
+
+- Task #120: GK Swapma to continue working on mock data. Harini's PR to be reviewed.
+
+- Task #121: Venkata to update PR with format: "Reduce dependency on LLM for factual organization data."
+
+- Vamsi Sai Garapati: Push code to branch and register PR once proper.
+
+</details>
