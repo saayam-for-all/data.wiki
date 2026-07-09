@@ -554,7 +554,7 @@ Task #120: Keerthana to contact other task assignees and start working. Gkswapna
 Task #121: Vishnu to make update on notification schema in two days. Sahil Mane to use user-skills table for IDs.
 
 Task #103: Gauri to push to own branch for lambda function experience.
-
+---
 </details>
 <details><summary>Meeting - 04/07/2026</summary>
 Date & Time:
