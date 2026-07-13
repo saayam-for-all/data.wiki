@@ -461,6 +461,97 @@ Prachi Deshpande & Saquib & Sana Desai
 
 <details>
 
+<summary>Meeting - 03/24/2026</summary>
+
+### Date & Time:
+- 03/24/2026 | 01:00PM PST
+
+### Meeting Lead:
+Saquib
+
+### Attendees:
+- Deekshith
+- Naman
+- Sanskruti
+- Ameya Shah
+- Anusha Dusakanti
+- Hamsa Raj
+- Sagarika
+- Manish
+- Sindhu
+- Srilaxmi
+- Hamsa
+- Leon
+- Syeda
+- Keerthana
+- Abhishek
+- Sahil
+- Shirsendu
+- Gauri
+- Vishnu
+- Anup
+- Ramu
+- Janhavi
+- Ruthwik
+- Sana
+- Saquib
+- Sugandha
+
+### Topics Discussed:
+
+- New members introduced themselves: Deekshith (recently completed a master's in computer science, hasn't started any tasks yet), Naman (assigned as a Data Engineering project manager, will assist with HR-related issues including onboarding and offboarding processes), and Sanskruti.
+
+- Saquib provided an overview of data engineering and analytics team activities, highlighting completed tasks including UI components that display organization and request metrics. The team is currently focused on creating mock data while waiting for key features like request submission and volunteer assignment to be implemented on the live website.
+
+- Both Anup and Ramu submitted good PR requests for task 100, and Saquib is deciding which to merge first. New team members were encouraged to reach out to product managers Janhavi and Ruthwik for task assignments rather than self-assigning.
+
+- Task #114: Nitesh had submitted it and different people were working on it. Team attempted to confirm attendance of team members working on the task including Ameya Shah, Anusha Dusakanti, and Hamsa Raj, though some participants could not be reached.
+
+- Task #118: Saquib reviewed progress, acknowledging Sagarika's good work. Manish recently received the assignment. Sindhu presented their approach which included creating an additional user table to handle different user categories. Saquib advised the team to collaborate with others working on related tables to avoid duplicate work.
+
+- Srilaxmi reported a small issue she is working on.
+
+- Hamsa raised questions about script organization and file placement for mock data generation. Saquib confirmed that initial work should be done in the current folder structure, with final files moving to the MoDDB folder once verification is complete.
+
+- Saquib advised against using LLMs for generating large datasets due to token limitations, suggesting a hybrid approach instead.
+
+- Leon is developing a generator script for request comments and volunteer ratings. Syeda is working on volunteer ratings implementation.
+
+- Discussion about notification table schema challenges regarding message types and primary keys. Saquib agreed to consult the database team for clarification.
+
+- Sahil discussed the notifications table, which contains duplicates due to recurring notifications of the same type. He mentioned completing the task and waiting for confirmation about the status column before pushing a PR.
+
+- Gauri sought clarification about task implementation. Saquib explained it should be worked on independently in a personal branch for learning purposes with AWS tools and lambda functions.
+
+- Arnaud shared his interview experience at Pattentier, including coding questions and a 3-hour block round. He performed well in the app design portion but struggled with an SQL question about databases. Sugandha advised that identifying knowledge gaps is valuable for future interviews and suggested using AI tools for preparation.
+
+- The team discussed managing attendance and participation, with around 38-40 attendees. Ruthwik and Janhavi are working on creating lists of non-responding members for potential removal from the group.
+
+### Action Item:
+
+- Saquib: Help Deekshith with the starter task. Check with the database team about the notification table schema and message content requirements, then post update in the group. Update task description regarding CSV/script folder structure. Follow up with product managers regarding team members who didn't respond during meeting. DM with Shirsendu to help with GitHub branch/commit process (if needed after checking documentation). Get an update from the database team regarding the notifications schema (including the status column) and communicate it to Sahil and Vishnu.
+
+- Hamsa: Complete PR for request comments and volunteer rating tables.
+
+- Leon: Open PR and create README explaining logic for request comments and volunteer rating tables.
+
+- Syeda: Complete PR for volunteer ratings in next 1-2 days.
+
+- Keerthana: Connect with team members working on task 120 to collaborate.
+
+- Abhishek: Wait for database team update before proceeding with notification messages.
+
+- Sahil: Wait for database team update regarding notification status values. Push a PR for the notifications table once confirmation on the status column is received.
+
+- Vishnu: Make an update on assigned tasks within one or two days.
+
+- Ruthwik, Janhavi: Complete the list of people who responded and did not respond to the poll, resolve discrepancies, and begin removing non-responsive members from the group within this week. Parse through and clean up attendance notes and send the list of non-attending members to Saquib. Remove members who have not updated their names as per group instructions. Track and maintain lists of members assigned to the class who are not attending meetings or responding, and coordinate with Saquib for follow-up as needed.
+
+</details>
+
+---
+<details>
+
 <summary>Meeting - 03/31/2026</summary>
 
 ### Date & Time:
