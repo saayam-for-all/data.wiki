@@ -1008,3 +1008,79 @@ Saquib & Sahil
 - All team members: Submit timesheets by tonight if not already done.
 
 </details>
+
+---
+
+<details>
+
+<summary>Meeting - 06/02/2026</summary>
+
+### Date & Time:
+- 06/02/2026 | 01:00PM PST
+
+### Meeting Lead:
+Saquib & Sana Desai
+
+### Attendees:
+- Anusha
+- Leon
+- Swapna
+- Nitish
+- Akhileshgoud
+- Divya
+- Prajakta
+- Vishnu
+- Vighnesh
+- Janhavi
+- Sana
+- Saquib
+- Sugandha
+- Sahil
+
+### Topics Discussed:
+
+- Saquib presented the current open task, which is creating a design document for moving data from Postgres to S3 for the request table (task #175), with the goal of helping users by providing contact details for organizations that can assist with their requests.
+
+- Saquib updated the team on completed tasks including get organizations and aggregation metrics, which have been integrated into the website. He outlined a new requirement for creating a design document to plan data migration from Postgres to S3 for the request table.
+
+- Sana presented updates on data analytics tasks, explaining that four tasks are in progress involving data fetching and manipulation from different databases, with testing currently underway and some issues being addressed by Sahil.
+
+- Janhavi mentioned she would post a poll after the meeting to determine who is actively working and needs task assignments, with the aim of cleaning up the group.
+
+- Saquib reminded the team that timesheets were due today and cannot be made up.
+
+- Sana confirmed they have documentation and task trackers ready, and mentioned that sample code has been merged for reference.
+
+- Anusha reported permission issues with pushing changes to PR. Sugandha instructed her to coordinate with the DevSecOps team about it, and Anusha agreed to take up a new task once the issue is resolved.
+
+- Swapna provided an update on schema parameterization differences between her local workbench setup and Anna's code.
+
+- Leon reported a permission denied issue when trying to push to GitHub. Saquib attributed this to recent DevSecOps team permission changes that are being resolved.
+
+- Nitish raised a question about adding reviews to a previously submitted PR for task 11E. Sana confirmed he could proceed to other tasks if the PR was already registered.
+
+- Divya reported waiting for the UI team to test completed code and mentioned coordinating with Sahil on required changes.
+
+- Several team members, including Prajakta and Vishnu, provided updates on their PRs and requested new tasks. Vighnesh confirmed completion of their assigned work with testing also done.
+
+- The team discussed filter changes for the beneficiary dashboard. Vighnesh confirmed that the current filters are sufficient for the MVP. Sana indicated that future filter changes might be considered for the next release.
+
+- Sugandha announced plans to open a forum for discussing job hunting experiences, though no one expressed interest in sharing at that time.
+
+### Action Item:
+
+- Divya: Coordinate with Sahil to support code changes and testing for the data analytics tasks, and assist if he needs help.
+
+- Janhavi: Post a poll after the meeting to identify who is actively working and who needs a new task, and use the results to clean up the group. Assign new tasks to team members who have completed their current tasks and are waiting for new assignments (e.g., Anusha, Prajakta, Vishnu, Vighnesh, etc.).
+
+- Sana: Text Sugandha after the meeting with details of the PR/permission issue faced by Anusha and Leon, and coordinate with DevSecOps team to resolve GitHub push/access issues.
+
+- Saquib: Support team members working on task #175 (design doc for moving data from Postgres to S3) and be available to answer questions.
+
+- Sugandha: Coordinate with DevSecOps team to escalate and resolve the GitHub permission/access issues reported by team members.
+
+- Sana & Saquib: Prepare and update documentation for completed and pending tasks, including a tracker, after the current testing phase is complete.
+
+- All team members: Ensure timesheets are submitted on time as per Saquib's reminder.
+
+</details>
