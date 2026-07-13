@@ -844,4 +844,76 @@ Saquib & Sana Desai
 </details>
 
 ---
+<details>
 
+<summary>Meeting - 05/26/2026</summary>
+
+### Date & Time:
+- 05/26/2026 | 01:00PM PST
+
+### Meeting Lead:
+Saquib & Sahil
+
+### Attendees:
+- Binyul (Vinay Bhattacharya)
+- Prajakta
+- Vighnesh
+- Dhruv
+- Shirsendu
+- Anup
+- Harini
+- Syeda
+- Janardhan
+- Lokesh
+- Manish
+- Lucia
+- Divya
+- Janhavi
+- Sana
+- Saquib
+- Sahil
+- Ruthwik
+
+### Topics Discussed:
+
+- Saquib welcomed everyone and introduced Binyul (Vinay Bhattacharya), a new member who recently joined as a master's graduate in Imaging Science from Rochester Institute of Technology.
+
+- Saquib outlined two sub-teams in data: data engineering and data analytics. He provided updates on data engineering tasks, including Lambda functions for computing metrics and retrieving relevant organizations for requests. He also introduced a new task for periodically moving request data from the database to S3, encouraging new team members to reach out to Janhavi or Ruthwik for task assignments.
+
+- Sahil provided an update on the data analytics team's current priorities, which include working on dashboards for KPIs, beneficiaries, and volunteers. The team is focused on replacing mock data with live data and connecting it to the front-end team for real-time visualizations. Sahil mentioned that tasks 160 through 138 are open for team members to work on, involving Lambda, Python, and SQL code, with local testing possible using SQL folder files.
+
+- Prajakta reported that she completed Phase 1 and Phase 2 of work on item 138 and submitted a PR the previous week. Sahil acknowledged the update and said they would review the PR.
+
+- Sahil and Vighnesh discussed updates on payload testing, with Vighnesh reporting that Rashmi's team completed the testing and is now finishing the final testing phase.
+
+- Dhruv reported completing a task and identified some errors that need to be fixed, with submission planned by end of day.
+
+- Shirsendu updated on progress, confirming that all required functions were implemented and only testing with a CSV file remains before raising a PR by the end of the day.
+
+- Anup is working on the Phase 2 error structure and error handling for task 160. Dhruv is assigned to two tasks and will work on this one after completing the other. Harini committed to raising a PR by the end of the week. Syeda completed part one and will work on average resolution time by category.
+
+- Saquib reminded the team that timesheets are due tonight with no make-up period, and encouraged everyone to submit them promptly.
+
+### Action Item:
+
+- A.Harini: Complete current analytics task and raise PR by the end of the week.
+
+- Anup: Continue working on error structure and error handling for Phase 2 of task 160.
+
+- Binyul: Reach out to Janhavi or Ruthwik if interested in being assigned to the new data engineering task (moving request data from database to S3) or other open Lambda function tasks.
+
+- Dhruv: Complete error resolution and submit PR for assigned task by end of day.
+
+- Prajakta: Wait for review of PR for task 138 (Phase 1 and 2 completed).
+
+- Shirsendu: Test the function using the provided CSV file and raise PR by end of day if tests pass.
+
+- Syeda: Start and complete work on "average resolution time by category" part, aiming to finish by end of week.
+
+- Vighnesh: Wait for Rashmi's team to complete testing of payloads and provide further updates.
+
+- All team members: Reach out to Sahil, Sana, or Vighnesh if facing difficulties with analytics tasks or if missing files are found in the SQL folder.
+
+- All team members: Submit timesheets by tonight if not already done.
+
+</details>
