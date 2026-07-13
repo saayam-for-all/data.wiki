@@ -684,3 +684,84 @@ Sahil Ashok & Sana Desai
 
 </details>
 
+---
+
+<details>
+
+<summary>Meeting - 05/05/2026</summary>
+
+### Date & Time:
+- 05/05/2026 | 01:00PM PST
+
+### Meeting Lead:
+Saquib & Sana Desai
+
+### Attendees:
+- Vishnu
+- Aditya Sama
+- Prajakta
+- Jayesh
+- Pawan
+- Rounak
+- Pavan
+- Divya
+- Vaishnavi
+- Leon
+- Vignesh
+- Janhavi
+- Sana
+- Sahil
+- Saquib
+- Sugandha
+- Ruthwik
+- Kranthi
+- SONIYA
+- Srilaxmi
+
+### Topics Discussed:
+
+- New team members introduced themselves: Vishnu (new data engineer who completed beginner tasks), Aditya Sama, Prajakta (assigned task 138 by Janavi), Jayesh (completed beginner tasks but not submitted the form yet), and Pawan (finished task 119, waiting for pull request).
+
+- Saquib provided an overview of the team's structure, consisting of Data Engineering and Data Analytics sub-teams. Recent work includes lambda functions for aggregating metrics and retrieving organization data for the beneficiary dashboard. The team is currently working on creating mock data for additional infrastructure and analytical use cases.
+
+- Sahil and Sana briefly described their data analytics work, including lambda functions for retrieving data from the main database and tasks related to requests, KPIs, beneficiaries, and volunteers. Saquib noted that the current dashboard uses mock data and mentioned ongoing efforts to replace it with actual database data once the request submission feature goes live.
+
+- The team discussed issues with data engineering tasks, particularly regarding 35 different tables created for user and request management that don't align properly across different team members' work. Saquib explained that while the team wanted to give flexibility for people to work on any task, this approach has created messiness in the data structure.
+
+- Divya reported completing phase one of task 146 and planned to test database credentials by the end of the day. Sana updated that tasks now require access to both Virginia and Ireland databases, particularly for beneficiary and volunteer analytics.
+
+- Kranthi sought guidance on accessing the database for real-time data connection. Sana advised testing locally first before requesting database access.
+
+- Vignesh reported work on the Ireland database. Janhavi noted they were waiting for access to assign remaining tasks to volunteers.
+
+- Saquib reminded the team that timesheets were due that night and emphasized the importance of submitting them on time, as late submissions would not be accepted.
+
+- Saquib introduced an ongoing project to streamline the HR onboarding process by creating an integrated onboarding form on the website, inviting interested team members to reach out for collaboration on API endpoints and Lambda functions.
+
+### Action Item:
+
+- Jayesh: Submit the beginner task completion form to get assigned to a new task.
+
+- Rounak: Complete beginner tasks and then request new tasks via the form.
+
+- Srilaxmi: Complete assigned data analytics task as soon as possible.
+
+- Vaishnavi: Update task 151 to include Ireland database as per updated requirements and complete testing.
+
+- Kranthi: Test script locally first, then request database access from Sana if needed for further testing.
+
+- SONIYA: Reach out to Sana for database access after local testing is complete.
+
+- Vighnesh: Continue working on task 138, including work on the Ireland database.
+
+- All team members: Submit timesheets before the due time tonight.
+
+- Sana and Sahil: Review code submissions for data analytics tasks and coordinate with volunteers on testing with mock data until further notice on database access.
+
+- Saquib: Discuss database access for analytics tasks with Rao in Thursday morning's call and communicate decision to team.
+
+- Interested team members: Reach out to Saquib if interested in working on the onboarding form/API endpoints project.
+
+- Janhavi and Ruthwik: Wait for access to be able to assign task 138 to remaining volunteers.
+
+</details>
