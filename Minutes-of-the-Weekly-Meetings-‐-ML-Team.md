@@ -590,3 +590,97 @@ Sugandha Agrawal & Prachi Deshpande & Saquib & Sana Desai
 
 </details>
 
+---
+
+<details>
+
+<summary>Meeting - 04/28/2026</summary>
+
+### Date & Time:
+- 04/28/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sahil Ashok & Sana Desai
+
+### Attendees:
+- Rounak
+- Naveen
+- Ameya
+- Anusha
+- Akanksha
+- Manish
+- Srilaxmi
+- Priyanka
+- Vamsi
+- Hamsa
+- Sahil
+- Jemin
+- Syeda
+- Vaishnavi
+- Shirsendu
+- Lokesh
+- Akhilesh
+- Nitish
+- Abhishek
+- Vishnu
+- Sana
+- Janhavi
+- Saquib
+- Sugandha
+
+### Topics Discussed:
+
+- Sahil Ashok led the meeting in place of Saket, with Sana covering data engineering updates on behalf of Sakib.
+
+- New team members Rounak and Naveen introduced themselves. Rounak joined the Data Engineering and Analytics group after completing a Master's in Data Science, and Naveen joined recently while on OPT status.
+
+- Task #114 (Synthetic Data Generation): Sana requested an update. Syeda completed this task and requested assignment to task 160, which Janhavi agreed to assign.
+
+- Ameya reported submitting a PR two weeks ago and waiting for a new task. Anusha mentioned having previously raised a PR that was paused but planned to raise a new one. Several team members, including Akanksha and Manish, confirmed they had submitted PRs for review by Saqib.
+
+- Sana noted that Saqib was currently the designated reviewer for PRs and committed to following up with the database team regarding delays in task completion, particularly regarding Pallavi's team.
+
+- Srilaxmi mentioned raising a PR last week, with Sagit assigned to review it.
+
+- Priyanka shared her progress on generating synthetic data using the existing schema and sought clarification on whether to create a new branch for the mock data generation scripts. Sana confirmed that working on her own branch was appropriate.
+
+- Vamsi accidentally committed code directly to the main branch instead of his own branch and offered to revert the commits. Sugandha emphasized that only authorized team members should commit to the main branch and suggested coordinating with the DevSecOps team to implement protection rules and restrict direct commits to main.
+
+- Several team members, including Hamsa, Sahil, and Jemin, confirmed they had raised PRs for their respective tasks, with Sana agreeing to follow up on pending reviews.
+
+- Several team members reported dependencies on task 114 (user table) before they could proceed with their own tasks.
+
+- Sahil Ashok coordinated updates on API-related tasks 146-151, with multiple team members providing progress reports.
+
+- Anusha raised a question about task 74 (KPI trend analysis) which was moved to backlog. Sana requested Janhavi to assign different tasks to Anusha instead.
+
+### Action Item:
+
+- Sana: Follow up with Pallavi and/or Krishna from DB team regarding delays in database-related PRs and verify status of dependent tasks. Coordinate with DevSecOps team to add branch protection rules to the main branch to prevent direct commits. Check with Saqib about review status of Ameya's and other pending PRs. Check with Sahil and Sakib about reopening or assigning task 74 (KPI trend analysis) and update. Update Sakib on pending PR reviews (as mentioned for jemin and others).
+
+- Janhavi: Assign new tasks to Anusha as per Sana's instruction.
+
+- Vamsi: Revert/fix the accidental commits to the main branch after the meeting.
+
+- Syeda: Start work on task 160 and reach out to Sana if data structure details are needed.
+
+- Anusha: Raise a new PR for task 114.
+
+- Nitish: Provide update on assigned task by next week.
+
+- Abhishek and Vishnu: Rework on task 121 once user table (task 114) data is ready.
+
+- Akhilesh: Complete task 146 this week.
+
+- Srilaxmi: Provide update on task 146 in 2-3 days.
+
+- Lokesh: Complete task 146 by this meeting.
+
+- Vaishnavi: Complete remaining phases of task 151 and update the team.
+
+- Shirsendu: Complete assigned task by this week.
+
+- All team members working on API tasks (160 and others): Begin work on assigned tasks, coordinate with each other on difficulties, and reach out to Sahil or Sana if issues arise.
+
+</details>
+
