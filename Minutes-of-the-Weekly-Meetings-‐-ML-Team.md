@@ -765,3 +765,83 @@ Saquib & Sana Desai
 - Janhavi and Ruthwik: Wait for access to be able to assign task 138 to remaining volunteers.
 
 </details>
+
+---
+<details>
+
+<summary>Meeting - 05/12/2026</summary>
+
+### Date & Time:
+- 05/12/2026 | 01:00PM PST
+
+### Meeting Lead:
+Saquib & Sana Desai
+
+### Attendees:
+- Alekhya
+- Rupali
+- Nithin
+- Ashutosh
+- Vignesh
+- Anup
+- Dhruv
+- Swapna
+- Manish
+- AKHILESHGOUD
+- Anusha
+- Leon
+- Syeda
+- Janhavi
+- Sana
+- Saquib
+- Sugandha
+- Ruthwik
+
+### Topics Discussed:
+
+- Janhavi reported ongoing access issues with GitHub task assignment permissions, which were affected by recent permission changes. Janhavi had contacted multiple team members including Krishna for resolution but had not received a response. Sugandha committed to checking with the data engineering team and following up on the issue immediately.
+
+- The team discussed progress on the 1.4 MVP, with Sana and Sakib leading data analytics and data engineering respectively. Sana reported that real data has been implemented using AWS Lambda functions, with four open tasks remaining: KPI, request volunteer, and beneficiary analytics, including data fetching from Ireland and Virginia regions.
+
+- The team welcomed four new members: Alekhya, Rupali, Nithin, and Ashutosh, who shared their backgrounds and experience levels. Guidance was provided on where they could best contribute based on their experience.
+
+- Saquib gave an overview of the organization's platform, explaining how it helps users submit help requests and connects them with relevant organizations and volunteers. He highlighted completed tasks including metrics computation and organization list compilation through Lambda functions.
+
+- Saquib discussed two main tasks for new joiners to work on: task 103 (daily metrics aggregation lambda) and task 98 (aggregate organization listings). Due to GitHub access issues, Janhavi and Ruthwik will manually assign tasks to new team members.
+
+- Saquib mentioned challenges with creating new data due to merge conflicts and PR requests, recommending that new team members avoid working on this task for now.
+
+- Vignesh reported completion of a task but noted issues with the Ireland database, which the DB team is addressing.
+
+- Several team members, including Anup, Dhruv, and Swapna, provided updates on their tasks, with some waiting for database access due to PII concerns.
+
+- Saquib and Sugandha clarified that only selected team members should have access to sensitive databases, and suggested using mock data or downloading files for analysis where possible.
+
+- Sana shared a brief update about her efforts to enroll the team in Walmart's Spark program.
+
+### Action Item:
+
+- Sugandha: Check with the relevant person (Krishna/product manager) regarding GitHub permissions issue for Janhavi and team, and follow up with the data engineering team.
+
+- Sana: Assign relevant data engineering and analytics tasks to new and interested team members once GitHub access is restored. Provide necessary database table files (or mock data) to team members working on analytics tasks, especially where direct database access is restricted due to PII concerns. Assign the Ireland database-related analytics task to interested team members once DB team resolves access issues. Add sample code/table data to relevant tasks in the repository for team reference. Coordinate with Sugandha to ensure Janhavi and Ruthwik get GitHub access.
+
+- Janhavi: Manually note down the names and tasks for team members who want to be assigned to tasks, and send names to Sana for assignment. Send Sana the names of team members interested in working on specific analytics tasks (from the form).
+
+- Manish: Provide update on assigned analytics task by next week.
+
+- AKHILESHGOUD: Complete assigned analytics task this week.
+
+- dhruv: Submit code for assigned volunteer analytics task by tomorrow.
+
+- Anusha: Send PR for KPI analytics task for review by Sana.
+
+- Leon: Open PR for completed local analytics task for review by Sana.
+
+- Syeda: Continue work on other assigned tasks instead of data creation, as per Saquib's guidance.
+
+- All team members: Submit RCF timesheet by end of day (today), as reminded by Saquib.
+
+</details>
+
+---
+
