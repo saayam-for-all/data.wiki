@@ -1255,3 +1255,66 @@ Sana Desai & Sahil
 - Sugandha: Catch up offline to discuss volunteers for the DevSecOps team and possible Java work. Share the list of potential volunteers for DevSecOps with Rashmi (if not already done).
 
 </details>
+
+---
+<details>
+
+<summary>Meeting - 07/07/2026</summary>
+
+### Date & Time:
+- 07/07/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sahil & Sugandha Agrawal
+
+### Attendees:
+- Sudhanshu
+- Mahaveer
+- Hiren
+- Nitish
+- Rounak
+- Pranav
+- Syeda
+- Rekha
+- Swathi
+- Shobhit
+- Manish
+- Madhumitha
+- Alekhya
+- Leon
+- Janhavi
+- Sana
+- Sahil
+- Saquib
+- Sugandha
+- Ruthwik
+
+### Topics Discussed:
+
+- Sugandha led the meeting with 21 attendees. Sana and Sakib were absent. Swathi reported that the data engineering team had minimal progress on documentation work from the previous week, with no new tasks created.
+
+- Introduced three new team members: Sudhanshu, Mahaveer, and Hiren, who all recently joined as data engineers with relevant educational backgrounds and experience. Sudhanshu and Mahaveer had completed beginner tasks, while Hiren was ready to receive assignments.
+
+- Sahil mentioned that there was currently one open task and indicated that more tasks would be available based on a message from Rao regarding the data analytics team.
+
+- PR 181 was under testing and had been sent to the front-end team for feedback. PR 179 was in progress.
+
+- Sahil explained that the data analytics team has been working on the application analytics dashboard for about a month and a half, successfully creating Lambda functions to fetch live data from the database for volunteers', beneficiaries', KPI, and requests dashboards. The team has been focusing on implementing time filters for the KPI and volunteers' dashboards over the past three weeks, with the KPI part nearly complete and work ongoing for the volunteers' dashboard.
+
+- Task #179 progress: Most members reported either completed work or plans to submit pull requests by the following day. Nitish, Rounak, and Pranav encountered access issues with pushing code to repositories. Sahil offered to connect them with the DevSecOps team for assistance.
+
+- Swathi provided an update that the data engineering team would now focus on two coding tasks instead of three, including creating a backend function to pull data for the request detail page.
+
+- Team members shared their job hunting experiences, particularly regarding visa status requirements and interview processes. Syeda and Rekha shared challenges related to visa status affecting their interview processes. Sugandha and Sahil offered guidance on interview preparation and career development through SIAM activities, emphasizing genuine preparation rather than paying for resume marketing services.
+
+### Action Item:
+
+- Janhavi: Add Shobhit, Manish, Madhumitha, and Alekhya to the list of assignees for task 179. Assign volunteers to the new data engineering task based on interest. Create a poll to identify how many people have access or PR raising issues. Share the list of absentees with Sugandha and send warnings to those absent for two consecutive meetings. Remove Leon from the task list as he left the organization. Note the names of people not present during the meeting.
+
+- Nitish: Send a screenshot of the error message to Sahil after the meeting for assistance.
+
+- Swathi: Edit the description of the new data engineering task for clarity.
+
+- Sahil: Get updates from volunteers for the data engineering team. Connect Rounak with someone from the DevSecOps team to resolve PR access issues. Help Pranav with push access issues after the meeting.
+
+</details>
