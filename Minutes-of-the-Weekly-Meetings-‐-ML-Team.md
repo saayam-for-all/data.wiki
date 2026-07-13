@@ -1084,3 +1084,174 @@ Saquib & Sana Desai
 - All team members: Ensure timesheets are submitted on time as per Saquib's reminder.
 
 </details>
+
+---
+<details>
+
+<summary>Meeting - 06/09/2026</summary>
+
+### Date & Time:
+- 06/09/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sana Desai & Sahil
+
+### Attendees:
+- Nitish
+- Rounak
+- Jemin
+- Dhruv
+- Vishnu
+- Prajakta
+- Madhumitha
+- Shobhit
+- Syeda
+- SONIYA
+- Sai
+- kranthi
+- shirsendu
+- Kavya
+- Kushi Shah
+- Kranti Garapathy
+- Janhavi
+- Sana
+- Sahil
+- Saquib
+- Sugandha
+- Raj
+
+### Topics Discussed:
+
+- Sana introduced herself as the data engineering team member working with Sahil and Vignesh on data analytics for SIAM, explaining their work on AWS Lambda functions and dashboards using Python and SQL.
+
+- Janhavi demonstrated the web application's four main tabs (request, KPI, beneficiary, and volunteer), showing that date filters have been implemented on the request, volunteer, and beneficiary tabs, but are still pending for the KPI and volunteer dashboards. The team needs to provide updated Lambda functions to implement the date filters on all dashboards as requested by Rao.
+
+- Team discussed progress on task 179, which involves adding filters for volunteers. Nitish sought guidance on local testing and was advised to use existing local data files in the scale folder rather than creating test data in a PostgreSQL database.
+
+- Dhruv submitted a PR for task 181 and needs to test task 179. Vishnu raised a PR for task 181 after resolving previous doubts about testing data.
+
+- Janhavi noted that two additional assignees, Kushi Shah and Kranti Garapathy, were working on task 179 but were not present in the meeting.
+
+- Sai planned to test code locally and post a PR. Syeda committed to posting her PR by the next day.
+
+- Sonia raised a question about duplicate PRs and missing date filters for completed/resolved requests. Sahil clarified it would use the OR keyword to handle both completed and resolved status. Sonia agreed to proceed with raising her PR that evening after reviewing the updated task requirements.
+
+- Sahil emphasized the importance of not merging code directly into the main branch and requested that team members follow proper pull request procedures. Sugandha noted that access restrictions for merging to the main branch were being handled by the DevSecOps team.
+
+- Prajakta, Madhumitha, and Shobhit provided updates on their task completion status and pending reviews.
+
+- Sugandha stressed the requirement for team members to attend at least two consecutive meetings weekly and maintain a minimum of 20 hours per week commitment, noting that SIAM faces government scrutiny regarding participant involvement and work hours.
+
+### Action Item:
+
+- Janhavi: Remove Purvansh from the task list as he has left. Track the names of people working on tasks 179 and 181.
+
+- Madhumitha: Work on task 179 this week.
+
+- Nitish: Test the code locally using local data files and create a PR for the task.
+
+- Prajakta: Complete the remaining points and finalize the task soon.
+
+- Rounak: Complete testing for the offline task and raise a PR this week.
+
+- SONIYA: Raise a PR for the task, even if the code is similar to others, and ensure to add the date filter for resolved/completed requests.
+
+- Sai: Test the code locally and raise a PR today or tomorrow.
+
+- Shobhit: Ask for a new task assignment, preferably in Data Analytics.
+
+- Sugandha: Speak with Rao and DevSecOps team to address access issues and consider training candidates in DevSecOps.
+
+- Syeda: Complete testing and raise a PR by tomorrow.
+
+- dhruv: Test the code for task 179 and raise a PR.
+
+- jemin: Raise the PR for the assigned task by tonight.
+
+- kranthi: Work on the assigned task (179) as per Sahil's guidance.
+
+- shirsendu: Be more proactive from this week and inform Sahil about the backlog task (151).
+
+- vishnu: Wait for the review of the raised PR for task 181.
+
+</details>
+
+---
+
+<details>
+
+<summary>Meeting - 06/23/2026</summary>
+
+### Date & Time:
+- 06/23/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sana Desai & Sahil
+
+### Attendees:
+- Kavya
+- Janhavi
+- Sana
+- Sahil
+- Saquib
+- Sugandha
+- Ruthwik
+
+### Topics Discussed:
+
+- Kavya provided an update on task 138, which involves beneficiary trend analysis, and mentioned she is nearly finished implementing the required databases and error handling.
+
+- Sahil clarified that task 138 is already integrated into AWS Lambda and functioning on the dashboard, and instructed Kavya to start working on task 179 instead.
+
+- Sana suggested that team members explore the organization's flow, architecture, and SIAM processes while waiting for new tasks.
+
+- Sugandha discussed the need to identify volunteers for DevSecOps training and Java work. Sana confirmed she had shared a list with Sugandha and Rashmi for this purpose.
+
+- The meeting discussed the addition of a new PM, Rishabh Sinwar, to the team. Janhavi confirmed that Rishabh had not joined the current meeting.
+
+### Action Item:
+
+- Kavya: Start working on task 179 instead of task 138.
+
+- Sugandha: Catch up offline to discuss volunteers for the DevSecOps team and possible Java work. Share the list of potential volunteers for DevSecOps with Rashmi (if not already done).
+
+</details>
+
+---
+
+<details>
+
+<summary>Meeting - 06/30/2026</summary>
+
+### Date & Time:
+- 06/30/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sana Desai & Sahil
+
+### Attendees:
+- Kavya
+- Janhavi
+- Sana
+- Sahil
+- Saquib
+- Sugandha
+- Ruthwik
+
+### Topics Discussed:
+
+- Kavya reported working on task 138 (beneficiary trend analysis) but was instructed by Sahil to stop working on that completed task and instead focus on task 179.
+
+- Sana suggested team members explore the organization's flow and architecture while waiting for new tasks.
+
+- The group discussed plans to train volunteers for the DevSecOps team with Java skills.
+
+- The meeting touched on the recent addition of a new PM, Rishabh Sinwar, who did not attend the meeting.
+
+### Action Item:
+
+- Kavya: Start working on task 179 instead of task 138.
+
+- Sugandha: Catch up offline to discuss volunteers for the DevSecOps team and possible Java work. Share the list of potential volunteers for DevSecOps with Rashmi (if not already done).
+
+</details>
