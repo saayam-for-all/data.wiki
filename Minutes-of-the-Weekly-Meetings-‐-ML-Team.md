@@ -1318,3 +1318,118 @@ Sahil & Sugandha Agrawal
 - Sahil: Get updates from volunteers for the data engineering team. Connect Rounak with someone from the DevSecOps team to resolve PR access issues. Help Pranav with push access issues after the meeting.
 
 </details>
+
+---
+
+<details>
+
+<summary>Meeting - 07/14/2026</summary>
+
+### Date & Time:
+- 07/14/2026 | 01:00PM PST
+
+### Meeting Lead:
+Saquib & Sana Desai
+
+### Attendees:
+- Hariom Sahu
+- Isan Agrawal
+- Sowjanya Lakshmi Anchula
+- Sai Prasanth
+- Rounak Laddha
+- Nitish Adla
+- Dhruvin Barot
+- Syeda Sanobar Asna
+- Alekhya Dawat
+- Sindhu Bhargavi Gajulapalli
+- Gauri
+- Hamsa Ramachandran
+- Ameya Shah
+- Swapna
+- Hiren Manani
+- Mahaveer Appini
+- Nithin Reddy Yanna
+- Krishna Tej Bhat
+- Prajakta Wankhede
+- Vighnesh Sridhar
+- Ruthwik Dhaipulle
+- Janhavi Chavan
+- Sudhanshu Ravindra Kadam
+- Rikita Dharani
+- Raj Thakkar
+- Dhruv Jain
+- Ajesh Thangaraj Nadar
+- Karthik Reddy Pasnoor
+- Saquib
+- Sana Desai
+- Sahil
+- Anup Balasaheb Pote
+- Vishnu K Menon
+- Akanksha B
+- Tanuhya Yerubandi
+- jemin miyani
+- Isan Agrawal
+- Kavya Rampalli
+- Sanskruti
+- Shirsendu
+- Kranthi Swapna
+- Khushi Shah
+- Janardhan Reddy
+- Leon Correia (left Saayam)
+- Ruchitkumar
+- SONIYA
+- Sahil Khandelwal
+- Jayesh
+- Pallavip31
+- Anusha Dusakanti
+- Manish Patturu
+
+### Topics Discussed:
+
+- New volunteers introduced themselves: Hariom Sahu, Isan Agrawal (leans towards data engineering), Sowjanya Lakshmi Anchula, and Sai Prasanth.
+
+- Saquib provided new volunteers with relevant information to help them get adjusted and onboarded, including guidance on beginner tasks.
+
+- Saquib told volunteers to check Saayam for all website dashboards with progress and features.
+
+- Task #203: Krishna Tej Bhat finished and raised PR but Rashmi messaged that the Java service team took it up and they are going with that solution.
+
+- Task #203: Prajakta Wankhede got assigned a few days back but hasn't started yet. Raj Thakkar was just assigned. Alekhya Dawat will raise PR by end of this week.
+
+- Task #181: Syeda Sanobar Asna submitted PR and just started this task. Pranav was working on it too and raised PR. Raj Thakkar worked on 181 and submitted work. Vishnu raised PR. Sanobar Asna also raised PR. Ruchitkumar also raised PR.
+
+- Sana updated that in the last scrum call, Rao was asking about whether the distance column has been updated. Saquib confirmed that it should be updated. Rao also asked for a pipeline to get data periodically. Saquib said he will check with Rao.
+
+- Sana leads data analytics. Application analytics has 4 tabs. Done with beneficiaries tab.
+
+- Task #179 for KPI: Anusha Dusakanti submitted PR for this task and is ready for a new task. Nitish Adla raised PR. Dhruv Jain submitted PR for 181 and will submit for 179 today. Jemin Miyani raised PR. Akanksha B worked on 179 and raised PR today. Anup Balasaheb Pote working on task and raised PR. Alekhya working on task but hasn't started yet, will start this week. Hamsa Ramachandran raised PR. Kranthi Swapna working on it. Shirsendu raised PR. Gauri Dhanawde raised PR. Mahaveer Appini raised PR. Sana told Mahaveer to start 181. Karthik working on 179 but unable to raise PR.
+
+- Sahil praised volunteers who raised PR for KPI tab.
+
+- Adding time filters to each dashboard. A new task will be created soon for a new organizations dashboard. In the meantime, there are tasks to get acquainted with AWS Lambda.
+
+- Sudhanshu attended his first meeting last week and has completed beginner tasks.
+
+- Group updates: Rounak Laddha gave update for task. Sahil Khandelwal messaged in group with update. Sanskruti updated in group. Shobhit messaged in group. Madhumitha messaged in group. Divya messaged in group. Kavya Rampalli not in call. SONIYA not in meeting. Pallavip31 not here. Jayesh not available. Khushi Shah not in meeting. Janardhan Reddy not in meeting. Manish Patturu not in meeting. Anusha Poojary not in meeting. Harini not in meeting. Sagarika Patha not in meeting. Leon left Saayam.
+
+### Action Item:
+
+- Saquib: Check with Rao about creating a pipeline for periodic data updates. Help new volunteers with onboarding and beginner tasks. Ensure distance column is updated as per Rao's request.
+
+- Alekhya Dawat: Raise PR for Task #203 by end of this week.
+
+- Syeda Sanobar Asna: Continue work on Task #181.
+
+- Dhruv Jain: Submit PR for Task #179 today.
+
+- Mahaveer Appini: Start working on Task #181 as instructed by Sana.
+
+- Karthik: Resolve issue preventing PR raise for Task #179.
+
+- Janhavi: Assign Sudhanshu to a new task now that beginner tasks are complete. Assign new volunteers to appropriate tasks.
+
+- Sana: Continue leading data analytics and coordinate with Rao on dashboard requirements.
+
+- All volunteers: Check Saayam website for dashboards with progress and features. Get acquainted with AWS Lambda tasks.
+
+</details>
