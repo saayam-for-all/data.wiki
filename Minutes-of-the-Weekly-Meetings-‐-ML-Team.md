@@ -1440,7 +1440,7 @@ Saquib & Sana Desai
 
 <summary>
 
-### Meeting - 07/16/2026
+Meeting - 07/16/2026
  
 </summary>
 
