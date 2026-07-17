@@ -1439,39 +1439,41 @@ Saquib & Sana Desai
 <details>
 
 <summary>
-### Meeting - 07/16/2026 
+
+### Meeting - 07/16/2026
+ 
 </summary>
 
-###Date & Time:
+### Date & Time:
 
 07/16/2026 | 10.00 am
 
-###Meeting Lead:
+### Meeting Lead:
 Scrum call with Rao
 
 
-###Topics Discussed:
+### Topics Discussed:
 
-###Saayam website search bar: 
+### Saayam website search bar: 
 The search bar should function like a Google-style search — capable of interpreting different types of queries and routing the user accordingly. For example, if a name is entered, it should take the user directly to that person's profile. If a category-type phrase like "donate clothes" is entered, it should map to the corresponding category page.
 
-###Offer letter issue: It was discussed that the start date mentioned on the offer letter will be considered the official work date, and this same date will be reflected in the relieving letter.
+### Offer letter issue: It was discussed that the start date mentioned on the offer letter will be considered the official work date, and this same date will be reflected in the relieving letter.
 
-###Sentiment analysis (Vighnesh): Vighnesh will be working on sentiment analysis and implementing it via a Step Function. A Lambda function has been written as part of the data engineering model. This needs to be finalized and integrated into the microservices architecture.
+### Sentiment analysis (Vighnesh): Vighnesh will be working on sentiment analysis and implementing it via a Step Function. A Lambda function has been written as part of the data engineering model. This needs to be finalized and integrated into the microservices architecture.
 Create Request page — voice/text input handling: When an end user creates a request, they currently enter a description as text. For users who are illiterate, the input will instead be recorded as audio. The system needs to convert this recorded message/word input and run it through sentiment analysis to determine and take the necessary follow-up action. This structure was already discussed earlier with Vighnesh.
 
-###Contact Us page (MVP 1.0): Saquib is leaving the organization and was working with Rashmi on the Contact Us page as part of MVP 1.0; it is ready to move to production. Currently the page isn't behaving as expected for end users — the testing page includes a note stating the team will respond within 24–48 hours, but this note is missing from the production version. Additionally, the page has multiple contact reason options (e.g., volunteer, internship, etc.), each mapped to a specific email address so the relevant team is notified when that reason is selected.
+### Contact Us page (MVP 1.0): Saquib is leaving the organization and was working with Rashmi on the Contact Us page as part of MVP 1.0; it is ready to move to production. Currently the page isn't behaving as expected for end users — the testing page includes a note stating the team will respond within 24–48 hours, but this note is missing from the production version. Additionally, the page has multiple contact reason options (e.g., volunteer, internship, etc.), each mapped to a specific email address so the relevant team is notified when that reason is selected.
 
-###Action Item:
+### Action Item:
 
-###Search bar : Implement multi-intent search functionality — route to user profiles on name match, and to category pages on category-type phrases (e.g., "donate clothes").
+### Search bar : Implement multi-intent search functionality — route to user profiles on name match, and to category pages on category-type phrases (e.g., "donate clothes").
 
-###HR/Offer letter team: Ensure offer letter start date is consistently reflected as the work date on the relieving letter.
+### HR/Offer letter team: Ensure offer letter start date is consistently reflected as the work date on the relieving letter.
 
-###Vighnesh: Complete sentiment analysis implementation via Step Function; finalize Lambda function and integrate into microservices.
+### Vighnesh: Complete sentiment analysis implementation via Step Function; finalize Lambda function and integrate into microservices.
 
-###Vighnesh / Data team: Build functionality on the Create Request page to convert voice/recorded input from illiterate users into text, run sentiment analysis, and trigger appropriate action.
+### Vighnesh / Data team: Build functionality on the Create Request page to convert voice/recorded input from illiterate users into text, run sentiment analysis, and trigger appropriate action.
 
-###Rashmi / Team (post-Saquib handoff): Fix Contact Us page for production — add the missing 24–48 hour response-time note, and verify all contact-reason-to-email mappings are working correctly before final production push.
+### Rashmi / Team (post-Saquib handoff): Fix Contact Us page for production — add the missing 24–48 hour response-time note, and verify all contact-reason-to-email mappings are working correctly before final production push.
 
 </details>
