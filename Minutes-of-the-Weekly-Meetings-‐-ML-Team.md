@@ -1473,3 +1473,110 @@ Create Request page — voice/text input handling: When an end user creates a re
 - Rashmi / Team (post-Saquib handoff): Fix Contact Us page for production — add the missing 24–48 hour response-time note, and verify all contact-reason-to-email mappings are working correctly before final production push.
 
 </details>
+
+---
+<details>
+
+<summary>Meeting - 07/21/2026</summary>
+
+### Date & Time:
+- 07/21/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sahil & Sana Desai
+
+### Attendees:
+- Ruthwik Dhaipulle
+- Janhavi Chavan
+- Sudhanshu Ravindra Kadam
+- Ruthvika Mamidyal
+- Madhumitha Pamala
+- Raj Thakkar
+- Sahil
+- Rounak Laddha
+- Vighnesh Sridhar
+- Hamsa Ramachandran
+- Anup Balasaheb Pote
+- Dhruvin Barot
+- Ameya Shah
+- Eshwar Anish
+- Alekhya Dawat
+- Sana Desai
+- Dhruv Jain
+- Hariom Sahu
+- Krishna Tej Bhat
+- Akanksha Boga
+- Prajakta Wankhede
+- Hiren Manani
+- Anusha Dusakanti
+- Shirsendu Maiti
+- Sowjanya Lakshmi Anchula
+- Tecil Jinu
+- Sugandha Agrawal
+- Jahnavi Devireddy
+- Mahaveer Appini
+- Swathi Ramesh
+- Adarsh Jadhav
+- Nithin Reddy Yanna
+- SONIYA SURAMPUDI
+- Ajesh Thangaraj Nadar
+- Isan Agrawal
+- Sandeep Nelavalli
+- Shobhit Dixit
+- Nitish Adla
+- Vaishnavi
+- Sahil Mane
+
+### Topics Discussed:
+
+- New volunteers introduced themselves: Eshwar Anish, Sowjanya Lakshmi Anchula, Tecil Jinu, Jahnavi Devireddy, Ruthvika Mamidyal, Sandeep Nelavalli, and others.
+
+- Sahil asked new volunteers if they have completed beginner tasks. Sahil Mane asked newbies if they had any questions about beginner tasks.
+
+- Sahil went over the repo and the data engineering contributing.md document. Went over Task #102.
+
+- Sahil warned volunteers not to self-assign and not to commit AWS keys and credentials.
+
+- Dashboard: Organization dashboard is there. Rao wants a new tab with all details on one dashboard. UI team is working on it.
+
+- Task #228: Two dashboards needed - Organization Overview Dashboard and Organization Performance Dashboard. Only used two tables.
+
+- Hiren Manani still working on it, recently assigned.
+
+- SONIYA will raise PR by this weekend.
+
+- Sana said we will make changes in DB. Check for changes in PR and change code likewise.
+
+- Tasks #181 and #179: Most people have raised PRs.
+
+- Task #228: Vaishnavi assigned recently.
+
+- Janhavi asked how to assign volunteers as only 228 is open. Sana asked Sugandha and Sahil. Sahil said even if not assigned, they can work on the task.
+
+- Ruthwik asked if we should make a poll. Sana told to work on organization dashboard.
+
+- Sahil said we don't have a perfect visual. Just met frontend team. They are willing to create a demo. Once approved they will create a task. Will have more work and tasks in coming weeks.
+
+- Sugandha asked volunteers if they wanted to share anything related to job search.
+
+### Action Item:
+
+- SONIYA: Raise PR by this weekend.
+
+- Hiren Manani: Continue working on Task #228.
+
+- Vaishnavi: Work on Task #228 as recently assigned.
+
+- Sana: Make changes in DB as needed. Check for changes in PR and update code accordingly.
+
+- Sahil: Coordinate with frontend team on dashboard demo. Once approved, create new task.
+
+- Janhavi: Assign volunteers to Task #228 even if not officially assigned, they can work on it.
+
+- New volunteers: Complete beginner tasks and reach out if any questions.
+
+- Sahil Mane: Continue helping newbies with beginner tasks.
+
+- All volunteers: Do not self-assign tasks. Do not commit AWS keys and credentials.
+
+</details>
