@@ -1580,3 +1580,209 @@ Sahil & Sana Desai
 - All volunteers: Do not self-assign tasks. Do not commit AWS keys and credentials.
 
 </details>
+
+---
+
+<details>
+
+<summary>Meeting - 07/28/2026</summary>
+
+### Date & Time:
+- 07/28/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sana Desai & Sahil
+
+### Attendees:
+- Sudhanshu
+- Vishnu
+- Alekhya
+- Hiren
+- Soniya
+- Janhavi
+- Ruthwik
+- Monika
+- Sugandha Agrawal
+- Sana Desai
+- Sahil
+- Sahil Mane
+- Vaishnavi
+- Shobhit
+- Nitish Adla
+- Rounak Laddha
+- Vighnesh Sridhar
+- Hamsa Ramachandran
+- Anup Balasaheb Pote
+- Dhruvin Barot
+- Ameya Shah
+- Eshwar Anish
+- Akanksha Boga
+- Prajakta Wankhede
+- Anusha Dusakanti
+- Shirsendu Maiti
+- Sowjanya Lakshmi Anchula
+- Tecil Jinu
+- Jahnavi Devireddy
+- Mahaveer Appini
+- Swathi Ramesh
+- Krishna Tej Bhat
+- Adarsh Jadhav
+- Nithin Reddy Yanna
+- Ajesh Thangaraj Nadar
+- Isan Agrawal
+- Sandeep Nelavalli
+- Hariom Sahu
+
+### Topics Discussed:
+
+- Sana led the meeting and explained the team's work on creating dashboards as part of application analytics, including request KPI, beneficiary, volunteer, and organization dashboards. The team is implementing a Lambda function to display these dashboards, with most components already completed except for the organization dashboard which is still in the implementation phase.
+
+- Janhavi was assigned to work on Task #228, which involves creating a Lambda function for the organization dashboard and incorporating new database changes including a contributor field that DVS will be adding.
+
+- Most team members reported they had completed their assigned tasks and would raise PRs by the end of the week, including Sudhanshu, Vishnu, Alekhya, Hiren, and Soniya.
+
+- Sana mentioned they received an API list from Rashmi for future work on MVP, which would require scheduling a separate call before creating new tasks. The team was informed to wait for task reassignment once the current work is completed and PRs are reviewed.
+
+- Vishnu confirmed completion of updates for both Task #228 and Task #191.
+
+- Sahil explained that the organization dashboard work is ongoing as they collaborate with the front-end team to determine the layout and key performance indicators. Team members should remain flexible for potential changes.
+
+- Monika, a new team member with over 10 years of enterprise software experience, introduced herself and discussed her transition into data science roles, particularly focusing on data strategy and product data scientist positions.
+
+- Monika raised concerns about the extensive effort being put into the dashboard without a finalized design. Sahil clarified that this work is needed due to limited current tasks for the data engineering and analytics team.
+
+- Sugandha explained that Python-based microservices are nearly complete and the focus is now on front-end development and dashboard implementation.
+
+- Sahil confirmed that the current dashboard works with the updated API.
+
+- Sahil raised concerns about volunteers needing GitHub training. Sugandha suggested creating a poll for interested volunteers, conducting a recorded training session, and updating a wiki page for future reference.
+
+- Sahil announced plans to migrate the dev and test repositories by populating them with code from the main branch. Team members will be instructed to stop working and not raise PRs during migration. He will share documentation on the new PR process, requiring all future PRs to be raised to the test branch only.
+
+- Sugandha advised Monika to consider power deployment engineering as a potential career path, suggesting it aligns well with her technical background and could lead to opportunities in data engineering and analytics.
+
+- Sana reported that Rao had requested work on data engineering tasks involving AWS S3 and data pipelines, with more details to be discussed in the next meeting.
+
+- Sugandha encouraged team members to share their interview and job search experiences to help others understand current market trends and positioning strategies.
+
+### Action Item:
+
+- Sahil: Generate a document on the verified database changes and share it with the front-end and database teams. Post a poll to identify volunteers interested in learning GitHub, and conduct a half hour session (recorded) to explain GitHub usage; update the wiki page with the reference material. Announce a specific day for repository branch migration (dev and test branches), and share a document on the new PR process post-migration. Reach out to Sakeb to invite him to share his interview and job search experiences in a future meeting.
+
+- Sana: Schedule a call with Rashmi to discuss the list of APIs for the web app, and then create tasks based on the discussion. Get more information from Rao regarding the data pipeline task for AWS S3 incremental loading, and plan the work for the data engineering team.
+
+- Sugandha: Arrange an offline team discussion with leads (Sana, Sahil) to discuss the data pipeline task.
+
+- Janhavi: Continue working on Task #228 for organization dashboard Lambda function.
+
+- All team members: Raise PRs by end of the week for completed tasks. Wait for task reassignment once current work is completed and PRs are reviewed. Do not raise PRs during repository migration. All future PRs to be raised to test branch only.
+
+</details>
+
+---
+
+<details>
+
+<summary>Meeting - 08/04/2026</summary>
+
+### Date & Time:
+- 08/04/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sugandha Agrawal & Sahil
+
+### Attendees:
+- Nupur
+- Sameer
+- Karthik
+- Swapna
+- Adarsh
+- Akanksha Bhuga
+- Dhruv Jain
+- Hiren
+- Jahnavi
+- Gauri
+- Anoop
+- Kartik
+- Mahaveer
+- Prajakta
+- Rutvika
+- Sai Manvija
+- Sai Prasanth
+- Shobhit Dixit
+- Sowjanya
+- Vaishnavi Tiwari
+- Vishnu
+- Janhavi
+- Sana Desai
+- Sahil
+- Sugandha Agrawal
+- Ruthwik Dhaipulle
+
+### Topics Discussed:
+
+- New members introduced themselves: Nupur (recent master's graduate in business analytics transitioning to data engineering), Sameer (DevOps engineer seeking to transition into data engineering), and Karthik (master's in artificial intelligence).
+
+- Sugandha announced opportunities for new team members to join communication and geospatial microservices teams. Geospatial Microservices team tracks volunteers using coordinate systems. Communications Microservices team implements APIs for WhatsApp and Zoom communication. Sugandha invited anyone interested in Python-based microservices to take a lead role in these teams.
+
+- Sahil announced that Janhavi Chavan, the project manager, would be responsible for assigning tasks going forward.
+
+- Sahil explained the team's work on creating four dashboards for the SIAM application analytics, including requests, KPI, beneficiary, and volunteers dashboards, which are nearly complete pending QA testing.
+
+- Sahil warned the team not to use AWS Parameter Store paths in their code. Missing code files and mock data will be added to the repository within 2-3 hours.
+
+- The team is also developing an Organizations Analytics API with metrics on growth trends, organization types, and sizes.
+
+- Dhruv mentioned potential new API tasks for the web app, pending confirmation from Sana, which would provide additional work for the team.
+
+- Several team members, including Sai Manvija, Vishnu, and others, committed to completing their work and submitting pull requests by the end of the week.
+
+- Sahil reminded everyone not to use AWS Parameter Store in their code and offered to create test CSV files if needed.
+
+- Swapna shared her interview experience for a data analyst role at G-fiber, which ended with rejection due to visa status requirements. The position was entry-level focused on data analysis work, with questions covering previous dashboard experience and future responsibilities.
+
+- Sugandha encouraged attendees to catch up on Wednesday and Thursday Scrum courses to better understand the team architecture for future interviews.
+
+### Action Item:
+
+- Adarsh: Review the code, test it locally (create CSV files if needed), and raise the PR.
+
+- Akanksha Bhuga: Raise the PR by Wednesday.
+
+- Dhruv Jain: Coordinate with Sana to confirm the new API tasks for the web app and then proceed accordingly.
+
+- Hiren: Test the code locally using local files and complete the task today.
+
+- Jahnavi: Await review on the recently raised PR.
+
+- Janhavi: Add Gauri and Anoop to the task list after the meeting.
+
+- Kartik: Finish the task and raise the PR by the end of this week.
+
+- Mahaveer: Make the required changes and resubmit the PR.
+
+- Nupur: Complete the assigned task as soon as possible.
+
+- Prajakta: Start and finish the assigned task by the end of this week.
+
+- Rutvika: Finish the assigned task as soon as possible.
+
+- Sahil: Add mock data files to the SQL folder in the repository within 1-2 hours after the meeting.
+
+- Sai Manvija: Make the required changes and submit the pull request by the end of this week.
+
+- Sai Prasanth: Finish local validation and payload response verification, then push the changes and create a PR.
+
+- Shobhit Dixit: Complete the task and raise the PR by the end of this week.
+
+- Sowjanya: Push the code and raise the PR.
+
+- Vaishnavi Tiwari: Complete the code and submit the PR as soon as possible.
+
+- Vishnu: Remove the AWS Parameter Store usage from the code and update the pull request accordingly.
+
+- All team members: Do not use AWS Parameter Store path in code; use local data files for testing.
+
+- Interested volunteers: Notify Sugandha or Sahil if interested in joining the Geospatial or Communications Microservices teams.
+
+</details>
