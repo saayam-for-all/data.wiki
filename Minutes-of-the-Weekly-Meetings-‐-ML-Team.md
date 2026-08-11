@@ -1786,3 +1786,67 @@ Sugandha Agrawal & Sahil
 - Interested volunteers: Notify Sugandha or Sahil if interested in joining the Geospatial or Communications Microservices teams.
 
 </details>
+---
+<details>
+
+<summary>Meeting - 08/11/2026</summary>
+
+### Date & Time:
+- 08/11/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sugandha Agrawal & Sana Desai
+
+### Attendees:
+- Himanshu
+- Matt
+- Arshiya
+- Saksham
+- Pratyush
+- Gnana (Pratyusha)
+- Vaibhav
+- Pratyusha
+- Gauri
+- Janhavi
+- Sana Desai
+- Sugandha Agrawal
+- Ruthwik Dhaipulle
+- Sahil
+
+### Topics Discussed:
+
+- Sugandha welcomed new team members: Himanshu (master's in software engineering with AI specialization, 3 years of data engineering experience), Matt (master's in data science, 5.5 years as data PM transitioning to data engineering), Arshiya (recent GIS graduate from UIUC interested in geospatial roles), Saksham (MS in computer science with AI/ML background), Pratyush (computational finance background, former backend developer and analyst at Morgan Stanley), Gnana (recently onboarded August 10th), Vaibhav (master's in data science, transitioning from full-stack to data engineering), and Pratyusha.
+
+- Sugandha informed new members that current work focuses on data analytics and engineering for the 1.0 MVP release, with more data engineering opportunities likely after 1.0 release. Encouraged attendance at weekly Wednesday and Thursday team meetings at 10 AM Pacific time.
+
+- Janhavi raised concerns about GitHub access issues affecting multiple volunteers who have been waiting 5-6 days for access. Sugandha suggested checking if they have offer letters before Sana helps resolve the GitHub access problem.
+
+- Sugandha encouraged experienced volunteers to assist Sana in managing the growing data engineering team. Himanshu, Arshiya, and Gauri volunteered.
+
+- Sana provided updates on data analytics work - developing a super admin dashboard with four tabs (Request, KPI, Beneficiary, and Volunteer) and now working on an organization dashboard that will fetch data from Postgres using AWS Lambda functions.
+
+- Sana mentioned structural changes to the dashboard but calculation format would remain the same. Front-end team and UI team are working on implementing dashboard changes once all PRs are ready.
+
+- Sana assigned task 175 about creating a data pipeline to S3 as a non-MVP priority project. Vaibhav volunteered to work on this task.
+
+- Sana also mentioned the need to help with AWS Lambda functions for the frontend team.
+
+- Sugandha emphasized that team members should post questions in group chats rather than direct messages to ensure broader support.
+
+- Team members shared updates about job search activities and upcoming interviews, with guidance provided on platform usage and strategies.
+
+### Action Item:
+
+- Gnana (Pratyusha): Complete beginner tasks before taking on task 175.
+
+- Janhavi: Post a message in the geospatial group requesting interested volunteers to join the weekly meeting. Share the list of volunteers facing GitHub access issues with Sana, after verifying they have an offer letter. Make note of volunteers (Himanshu, Arshiya, Gauri) who volunteered to help Sana. Add an additional column in the tracker sheet for new volunteers to mention if they have an offer letter.
+
+- Sana: Help volunteers with GitHub access issues once verified by Janhavi.
+
+- Vaibhav: Contribute to data engineering task 175 (pipeline to save data periodically in S3) and review the related documents.
+
+- Himanshu, Arshiya, Gauri: Volunteer to help Sana manage the data engineering team; Sana will follow up with them within the week.
+
+- All volunteers: Attend weekly Wednesday and Thursday team-level scrum calls at 10 AM Pacific time. Post questions or issues in the data group chat instead of direct messaging, unless necessary.
+
+</details>
