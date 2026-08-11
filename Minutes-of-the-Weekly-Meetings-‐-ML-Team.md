@@ -1786,6 +1786,7 @@ Sugandha Agrawal & Sahil
 - Interested volunteers: Notify Sugandha or Sahil if interested in joining the Geospatial or Communications Microservices teams.
 
 </details>
+
 ---
 
 <details>
