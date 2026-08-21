@@ -1852,6 +1852,7 @@ Sugandha Agrawal & Sana Desai
 - All volunteers: Attend weekly Wednesday and Thursday team-level scrum calls at 10 AM Pacific time. Post questions or issues in the data group chat instead of direct messaging, unless necessary.
 
 </details>
+
 ---
 <details>
 
