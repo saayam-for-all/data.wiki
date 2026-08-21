@@ -1852,3 +1852,145 @@ Sugandha Agrawal & Sana Desai
 - All volunteers: Attend weekly Wednesday and Thursday team-level scrum calls at 10 AM Pacific time. Post questions or issues in the data group chat instead of direct messaging, unless necessary.
 
 </details>
+---
+<details>
+
+<summary>Meeting - 08/18/2026</summary>
+
+### Date & Time:
+- 08/18/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sahil & Sana Desai
+
+### Attendees:
+- Praneeth
+- Mohammad
+- Purnendu
+- Arshiya
+- Venkata Sai
+- Yashaswi Gurram
+- Vishnu Menon
+- Alekhya
+- Sudhanshu
+- Chinna Sai
+- Hiren Manani
+- Vaishnavi Tiwari
+- Shirsendu
+- Dhruv Jain
+- Dhruvin Barot
+- Binyul
+- Adarsh Jadhav
+- Mahaveer Appini
+- Bhargav Teja
+- Akanksha Boga
+- Eshwar
+- Antarang Sharma
+- Shobit Dixit
+- Janhavi
+- Karthik Reddy
+- Nupur Ghosalkar
+- Prajakta Wankhede
+- Ruthvika
+- Ajesh
+- Karthik Bhramanapalli
+- Hamsa Ramachandran
+- Sowjanya
+- Priyanka
+- Tecil
+- Anup Balasaheb Pote
+- Gauri Dhanawde
+- Sai Chintala
+- Nidhi Shrivastav
+- Sai Ram Reddy
+- Sandeep Nelavalli
+- Sai Vignesh Chintala
+- Vaibhav
+- Sana Desai
+- Sahil
+- Sugandha Agrawal
+- Janhavi Chavan
+- Ruthwik Dhaipulle
+
+### Topics Discussed:
+
+- New volunteers introduced themselves: Praneeth, Mohammad, and Purnendu.
+
+- Arshiya asked about geospatial work.
+
+- Sahil went over the Saayam dashboard Netlify app.
+
+- Task #228 updates:
+  - Venkata Sai not in meeting.
+  - Yashaswi Gurram messaged in group and raised PR, not in meeting.
+  - Vishnu Menon raised PR.
+  - Alekhya raised PR.
+  - Sudhanshu raised PR but there were changes so working on it. Will raise PR this week.
+  - Chinna Sai raised PR.
+  - Hiren Manani raised PR but changes to be worked on.
+  - Rupendra left the organization.
+  - Soniya not in meeting.
+  - Vaishnavi Tiwari raised PR but didn't get feedback so she's waiting.
+  - Shirsendu in meeting.
+  - Dhruv Jain messaged, not in meeting.
+  - Dhruvin Barot raised PR but hasn't made changes suggested last week.
+  - Binyul will raise PR within 3 days.
+  - Adarsh Jadhav raised PR last week, working on feedback.
+  - Mahaveer Appini raised PR.
+  - Bhargav Teja raised PR.
+  - Akanksha Boga did data validation and local data preparation.
+  - Eshwar not in meeting.
+  - Antarang Sharma not in meeting.
+  - Shobit Dixit raised PR.
+  - Janhavi raised PR but did not make changes.
+  - Karthik Reddy raised PR yesterday.
+  - Nupur Ghosalkar raised PR.
+  - Prajakta Wankhede raised PR.
+  - Ruthvika messaged in group.
+  - Ajesh not in meeting.
+  - Karthik Bhramanapalli raised PR.
+  - Hamsa Ramachandran raised PR.
+  - Shirsendu raised PR for 228.
+  - Sowjanya needs to make changes, will do it by end of the day.
+  - Priyanka not in meeting.
+  - Tecil in final stage of testing.
+  - Anup Balasaheb Pote will raise PR by weekend.
+  - Gauri Dhanawde not in meeting, messaged in group.
+  - Sai Chintala not in meeting.
+  - Ujwala left Saayam.
+  - Nidhi Shrivastav not in meeting, newly assigned.
+  - Sai Ram Reddy not in meeting, newly assigned.
+  - Sandeep Nelavalli newly assigned.
+  - Sai Vignesh Chintala raised PR for 220.
+
+- Sana went over steward dashboard. Shirsendu raised PR and will work on changes.
+
+- Vaibhav needs GitHub access. Just raised PR.
+
+### Action Item:
+
+- Sudhanshu: Make required changes and raise PR this week.
+
+- Hiren Manani: Work on changes for PR.
+
+- Dhruvin Barot: Make changes suggested last week.
+
+- Binyul: Raise PR within 3 days.
+
+- Adarsh Jadhav: Continue working on feedback from PR.
+
+- Sowjanya: Make changes and complete by end of the day.
+
+- Anup Balasaheb Pote: Raise PR by weekend.
+
+- Vaibhav: Get GitHub access resolved.
+
+- Tecil: Complete final stage of testing.
+
+- Shirsendu: Work on changes for steward dashboard.
+
+- Sana: Follow up on GitHub access for Vaibhav.
+
+- All volunteers: Continue working on PR feedback and raise PRs once changes are complete.
+
+</details>
