@@ -1995,3 +1995,100 @@ Sahil & Sana Desai
 - All volunteers: Continue working on PR feedback and raise PRs once changes are complete.
 
 </details>
+
+--
+<details>
+
+<summary>Meeting - 08/25/2026</summary>
+
+### Date & Time:
+- 08/25/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sahil & Sana Desai
+
+### Attendees:
+- Tanisha Mukherjee
+- Krupa Panchal
+- Somesh
+- Saachi
+- Muskan Bird
+- Alekhya
+- Atharva
+- Mahaveer
+- Karthik
+- Saksham
+- Vaibhav
+- Srijani
+- Pratyush
+- Sameer
+- Nitish
+- Sathyapal
+- Tecil
+- Rekha
+- Divya
+- Janhavi
+- Sana Desai
+- Sahil
+- Sugandha Agrawal
+- Ruthwik Dhaipulle
+
+### Topics Discussed:
+
+- Sugandha welcomed new team members: Tanisha Mukherjee (recent Master's graduate from Mercy University, data science specialization, based in New York), Krupa Panchal (joined previous Tuesday, Master's in Information Technology and Management at Milan Institute of Technology, focusing on data engineering), Somesh, Saachi, and Muskan Bird.
+
+- Sahil provided an overview of the data analytics team's work on building dashboards for the Super Admin Dashboard in the Siam Netlify app. The team has developed four dashboards: Requests, KPIs, Beneficiaries, and Volunteers, using AWS Lambda functions and PostgreSQL database. They are currently working on an Organizations dashboard.
+
+- Task #273 updates:
+  - Mahaveer raised PR.
+  - Karthik planning to raise PR by tomorrow or day after.
+  - Saksham will raise PR by end of tomorrow.
+  - Atharva asked clarification question about joining users and volunteers tables. Sana confirmed CSV exists.
+  - Vaibhav committed to raising PR by tomorrow and agreed to help with data pipeline.
+  - Srijani working on task, waiting for GitHub access.
+  - Pratyush working on task.
+  - Sameer will start working and complete by tomorrow.
+  - Nitish will go through and start working on task.
+  - Tecil continuing work and will raise PR.
+
+- Janhavi mentioned work was completed on issue 273 and progress made on issue 228.
+
+- Alekhya explained two new tasks:
+  - Issue 289: Build an API in volunteer microservices to return available volunteers based on help request criteria including skill matching, location matching, and volunteer status.
+  - Issue 290: Create an API to retrieve currently assigned volunteers for review requests.
+
+- Sana instructed Janhavi to work on these tasks after completing task 273.
+
+- Sana emphasized the importance of attending weekly scrum meetings and completing timesheets properly. Missing meetings could result in removal from the group.
+
+- Janhavi agreed to circulate a Google Sheet for new task requests and GitHub issues.
+
+- Team discussed job search experiences. Divya shared challenges facing candidates with OPT status in competitive markets and suggested local chamber of commerce events as valuable networking opportunities.
+
+### Action Item:
+
+- Atharva: Raise a PR for Task #273 in around 2 days.
+
+- Janhavi: Assign a new task to Rekha and circulate a Google Sheet for task assignment and GitHub issues. Assign volunteers to the new tasks (Issues 289 and 290) created by Alekhya, preferably those who have worked on organization dashboard before and raised a PR.
+
+- Karthik: Raise a PR for Task #273 by tomorrow or day after.
+
+- Nitish: Go through and start working on Task #273.
+
+- Saksham: Raise a PR for Task #273 by end of tomorrow.
+
+- Sameer: Start working on Task #273 and complete it by tomorrow.
+
+- Sana: Attach a screenshot to Task #289 for reference.
+
+- Sathyapal: Provide GitHub ID to Janhavi for access issues.
+
+- Srijani: Start working on Task #273 after getting GitHub access.
+
+- Tecil: Continue working on Task #273 and raise a PR.
+
+- Vaibhav: Raise a PR for Task #273 by tomorrow and assist Sana with data pipeline.
+
+- All volunteers: Fill up the timesheet with correct task ID and description, selecting "Data Engineering" option. Attend weekly scrum meetings consistently to avoid removal from the group. Use mock datasets from the SQL folder for testing instead of AWS Parameter Store links in PRs. Reach out to Sana, Alekhya, or Sahil for queries related to new tasks (Issues 289 and 290).
+
+</details>
