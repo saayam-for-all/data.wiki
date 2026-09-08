@@ -2093,3 +2093,177 @@ Sahil & Sana Desai
 - All volunteers: Fill up the timesheet with correct task ID and description, selecting "Data Engineering" option. Attend weekly scrum meetings consistently to avoid removal from the group. Use mock datasets from the SQL folder for testing instead of AWS Parameter Store links in PRs. Reach out to Sana, Alekhya, or Sahil for queries related to new tasks (Issues 289 and 290).
 
 </details>
+
+---
+
+<details>
+
+<summary>Meeting - 09/08/2026</summary>
+
+### Date & Time:
+- 09/08/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sana Desai & Sahil
+
+### Attendees:
+- Achyuth
+- BVSSumanth
+- Dhruvin Barot
+- Nitish Adla
+- Tecil
+- Adarsh Jadhav
+- Hamsa Ramachandran
+- Mahaveer Appini
+- SaiVignesh
+- Vaishnavi Tiwari
+- Karthik Reddy
+- Janhavi Devireddy
+- Atharva
+- Saksham Shivansh
+- Sameer Shaikh
+- Gaurav Acharya
+- Vaibhav
+- Antarang Sharma
+- Devi Srijani
+- Pratyush
+- Lohith Vattikuti
+- Lokesh Saroj
+- Sai Khandelwal
+- Sai Manvija
+- Raj
+- Shobhit
+- Anusha Dusakanti
+- Nupur
+- Sudhanshu Kadam
+- Dokaba
+- Matt Das
+- Praneeth Reddy
+- Rekha
+- Prajakta Wankhede
+- Sai Akash
+- Kranthi
+- Ruthwika
+- Venkata
+- Vishnu K Menon
+- Ajith Kanumuri
+- Ramprakash
+- Sagarika Patha
+- Sakshg37
+- Saksham
+- Ajesh
+- Akanksha Boga
+- Sana Desai
+- Sahil
+- Sugandha Agrawal
+- Janhavi Chavan
+- Ruthwik Dhaipulle
+
+### Topics Discussed:
+
+- Sugandha asked Sana for a list of APIs.
+
+- New volunteers introduced themselves.
+
+- Sana went over the dashboard.
+
+- Task #273 updates:
+  - Achyuth not in meeting but texted working on task.
+  - BVSSumanth not in meeting.
+  - Dhruvin Barot still working on task.
+  - Nitish Adla will raise PR by Thursday.
+  - Tecil will raise PR soon.
+  - Adarsh Jadhav messaged about missing meeting, will raise PR today.
+  - Hamsa Ramachandran raised PR last week.
+  - Mahaveer Appini raised PR, working on 295 now.
+  - SaiVignesh not in meeting.
+  - Vaishnavi Tiwari not in meeting due to job screening call.
+  - Karthik Reddy will raise PR soon.
+  - Janhavi Devireddy messaged in group.
+  - Atharva will raise PR soon.
+  - Saksham Shivansh was working but got assigned a new task and got confused. Was told to work on what he got first.
+  - Dhruv Jain left.
+  - Sameer Shaikh not in meeting.
+  - Gaurav Acharya will raise PR.
+  - Vaibhav raised PR, needs new task.
+  - Antarang Sharma not in meeting but raised PR.
+  - Devi Srijani not in meeting but messaged in group.
+  - Pratyush had issues with the task, was told to talk to other volunteers.
+  - Lohith Vattikuti not in meeting.
+  - Lokesh Saroj just started working, will raise PR by Thursday.
+  - Sai Khandelwal not in meeting.
+  - Sai Manvija raised PR.
+
+- Task #301: Raj assigned.
+
+- Task #302: Shobhit was asking so he was assigned. Told to raise PR soon.
+
+- Task #289 updates:
+  - Network issues.
+  - Anusha Dusakanti was assigned in August, told to raise PR soon.
+  - Nupur still working, will submit by end of week.
+  - Sudhanshu Kadam messaged in group.
+  - Dokaba not feeling well.
+  - Hamsa Ram has issues with task.
+  - Matt Das was busy last week, will raise PR.
+  - Praneeth Reddy still working.
+  - Rekha working on task.
+  - Prajakta Wankhede recently assigned.
+
+- Task #295 updates:
+  - Sai Akash not here.
+  - Kranthi not in meeting.
+  - Ruthwika not in meeting.
+  - Venkata was assigned recently.
+  - Vishnu K Menon will raise PR by end of week.
+  - Ajith Kanumuri started working.
+  - Mahaveer started working.
+  - Pratyush started working.
+  - Ramprakash not in meeting.
+  - Sagarika Patha not in meeting.
+  - Sakshg37 not in meeting.
+  - Saksham will start working soon.
+  - Ajesh just assigned today.
+  - Akanksha Boga just assigned today.
+
+- Sahil talked about discrepancies in data files.
+
+### Action Item:
+
+- Nitish Adla: Raise PR for Task 273 by Thursday.
+
+- Tecil: Raise PR for Task 273 soon.
+
+- Adarsh Jadhav: Raise PR for Task 273 today.
+
+- Mahaveer Appini: Work on Task 295.
+
+- Karthik Reddy: Raise PR for Task 273 soon.
+
+- Atharva: Raise PR for Task 273 soon.
+
+- Gaurav Acharya: Raise PR for Task 273.
+
+- Vaibhav: Needs new task assigned.
+
+- Lokesh Saroj: Raise PR for Task 273 by Thursday.
+
+- Raj: Work on Task 301.
+
+- Shobhit: Raise PR for Task 302 soon.
+
+- Anusha Dusakanti: Raise PR for Task 289 soon.
+
+- Nupur: Submit Task 289 by end of week.
+
+- Matt Das: Raise PR for Task 289.
+
+- Vishnu K Menon: Raise PR for Task 295 by end of week.
+
+- Sahil: Address discrepancies in data files.
+
+- Janhavi: Assign new task to Vaibhav.
+
+- Sana: Provide list of APIs to Sugandha.
+
+</details>
