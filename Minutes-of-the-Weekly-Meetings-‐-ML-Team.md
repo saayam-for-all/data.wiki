@@ -2101,7 +2101,7 @@ Sahil & Sana Desai
 <summary>Meeting - 09/08/2026</summary>
 
 ### Date & Time:
-- 09/08/2026 | 01:00PM PST
+- 09/01/2026 | 01:00PM PST
 
 ### Meeting Lead:
 Sana Desai & Sahil
