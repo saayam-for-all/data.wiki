@@ -2267,3 +2267,91 @@ Sana Desai & Sahil
 - Sana: Provide list of APIs to Sugandha.
 
 </details>
+
+---
+<details>
+
+<summary>Meeting - 09/22/2026</summary>
+
+### Date & Time:
+- 09/22/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sahil & Sana Desai
+
+### Attendees:
+- Somesh
+- Raj
+- Saachi
+- Tanisha
+- Viraj
+- Snehal
+- Rahul
+- Mohammed
+- Rushikesh
+- Kush
+- Rounak
+- Purnendu
+- Surabhi
+- Adarsh
+- Gauri
+- Sudhanshu
+- Bhavanand
+- Hamsa
+- Parth
+- Swapna
+- Vaibhav
+- Nishtha
+- Janhavi
+- Sana Desai
+- Sahil
+- Sugandha Agrawal
+- Ruthwik Dhaipulle
+
+### Topics Discussed:
+
+- Sahil and Sana introduced themselves as leads for the data engineering and data analytics team at SIAM. They explained the team's current work on AWS Lambda functions using Python and SQL to compile data in JSON format for various stakeholders.
+
+- Sana outlined upcoming tasks related to the organization's dashboard, including creating new tabs and implementing time filters, while emphasizing the importance of using the dev branch for pull requests and following the CICD workflow.
+
+- The group discussed preparing to review Nishtha's draft for the organization's dashboard. Sana agreed to share the document with Jani for screen sharing.
+
+- Task #336 updates: Multiple members including Somesh, Raj, Saachi, Tanisha, Viraj, Snehal, Rahul, Mohammed, Rushikesh, Kush, Rounak, Purnendu, Surabhi, and Adarsh reported they had raised PRs for their assigned tasks. Sudhanshu confirmed he started working on task 336 and will raise a PR this week.
+
+- Several team members including Bhavanand and others reported their names were missing from the task list. Janhavi explained that names are removed from the list after missing two consecutive meetings or not working on assigned tasks.
+
+- Gauri and Snehal encountered access issues with GitHub and AWS S3 write permissions. Janhavi and Sahil provided guidance on how to resolve these access problems by submitting detailed forms to the DevSecOps team.
+
+- Janhavi confirmed that new volunteers were assigned to task 133 today, as there were no other available tasks for inactive team members.
+
+- The team was instructed to fill out the task readiness form to be assigned new tasks, with instructions available in the WhatsApp group and README file in the Data Repo.
+
+- Janhavi confirmed that newcomers should be assigned to new tasks rather than task 336, and agreed to close several completed tasks including 301, 179, and 121.
+
+- Multiple team members reported GitHub access issues, with Parth and Swapna not receiving access despite submitting forms. Vaibhav encountered S3 bucket permission problems.
+
+- Sahil requested that team members experiencing GitHub access issues send their email addresses and GitHub IDs to him personally, as he knows someone in DevSecOps who can help resolve these issues within the typical 48-hour timeframe.
+
+- Snehal shared the write-up for the new test case with Sana to be uploaded to the wiki page.
+
+- Sana and Sahil agreed to arrange a separate meeting with Rashmi to discuss and present a solution for Elastic Cache.
+
+### Action Item:
+
+- Gauri: Fill out the access hub form again to request write access for GitHub.
+
+- Janhavi: Check with DevSecOps (Arushi Gaikwar) about AWS S3 write access for Sana and Vaibhav. Add the names of Sudhanshu, Bhavanand, Hamsa, and others who are working on task 336 but not listed, to the assignment list. Assign newcomers to the new tasks that Sahil will create, not to task 336. Ping Arushi Gaikwar again regarding GitHub collaborator/write access for volunteers like Swapna.
+
+- Sahil: Conduct pull request review for task 336 today and tomorrow. Add two new tasks for the size and contribution tab, and rating and type tab, including time filters. Cross-check with the DevSecOps team about GitHub access issues for Parth and others who send their details.
+
+- Sana: Ask volunteers working on AWS S3 tasks to provide a detailed description of their work and access needs to the DevSecOps team. Close task 301 (emergency contact JSON file) and other old tasks (e.g., 179, 121) as discussed.
+
+- Snehal: Share the write-up for the new test case with Sana to be uploaded to the wiki page.
+
+- All volunteers: Raise PRs to the dev branch, not the main branch, and follow the CICD workflow (dev -> test -> main). Fill out the task readiness form after completing a PR to be assigned new tasks.
+
+- Sana and Vaibhav: Attend Rao's scrum call on Thursday to discuss AWS S3 upload permission issues.
+
+- Sana and Sahil: Arrange a separate meeting with Rashmi to discuss and present a solution for Elastic Cache.
+
+</details>
