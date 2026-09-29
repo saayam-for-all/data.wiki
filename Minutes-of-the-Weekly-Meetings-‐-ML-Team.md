@@ -2355,3 +2355,257 @@ Sahil & Sana Desai
 - Sana and Sahil: Arrange a separate meeting with Rashmi to discuss and present a solution for Elastic Cache.
 
 </details>
+
+---
+
+<details>
+
+<summary>Meeting - 09/29/2026</summary>
+
+### Date & Time:
+- 09/29/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sana Desai & Sahil
+
+### Attendees:
+- Mahaveer Appini
+- Somesh Kennedy
+- Soniya
+- Siddharth Adhikari
+- Achyuth Undrakonda
+- Gauri Dhanawade
+- Binyul Bajracharya
+- antarangsharma
+- abdul mannan shaik
+- Sahil khandelwal
+- Ajith Kanumuri
+- Sandeep Nelavalli
+- Praneet Reddy
+- Saksham Shivansh Gaur
+- Anup Balasaheb Pote
+- vishnu k menon
+- Snehal Mule
+- Lokesh m Saroj
+- Siddhanth
+- Siddharth Singh
+- Tejaswini Kulkarni
+- Prajakta Wankhede
+- Rahul Balasubramani
+- akash thota
+- Adarsh Jadhav
+- Hariom Kamtaprasad Sahu
+- Nupur Ghosalkar
+- Alekhya
+- Rushikesh P Dhumal
+- Manogna Ramakrishna
+- Shiv Karthee
+- Nitish Adla
+- Venkata Naveen Chava
+- Dhruvin Barot
+- Aishwarya Ghaiwat
+- Viraj
+- Ruthwik Dhaipulle
+- Janhavi Chavan
+- Sai Manvija Cherukuri
+- Atharva Huddare
+- Rohit Bhosale
+- Tecil Jinu
+- Pooja Borade
+- Nesh Rochwani
+- Sudeeptha Bal
+- Bhavanand
+- Anvitha Sathenapally
+- Shobhit Dixit
+- Vaishnavi Tiwari
+- Rounak Laddha
+- Priyanka Settipalli
+- sana desai
+- Krupa Panchal
+- SARTH Patel
+- Tanisha Mukherjee
+- Jeevan Deep
+- Hamsa Ramachandran
+- Rekha Rani
+- Vighnesh Sridhar
+- Hiren Manani
+- Unmesh Achar
+- Surabhi Nair
+- Harshit Piyush Mathur
+- Rushikesh Deshpande
+- Sudhanshu Ravindra Kadam
+- Suwathi Raja
+- himanshu pant
+- Sugandha Agrawal
+- A.Harini
+- Purnendu Kale
+- Jeneel dollar Panchal
+- Raj Thakkar
+- VAIBHAV VINAY RANASHOOR
+- Fatema Khan
+- Parth Drona
+- Manish Patturu
+
+### Topics Discussed:
+
+- Sana went over the dashboard.
+
+- Volunteers introduced themselves.
+
+- Task #370 updates:
+  - Achyuth raised PR.
+  - Somesh will raise PR soon.
+  - Tecil finished task and raised PR.
+  - Saachi working on it, will raise by EOD.
+  - Siddharth raised PR.
+  - Tanisha raised PR.
+  - Viraj raised PR.
+  - Krupa traveling, will finish by Friday.
+  - Hamsa still working on it.
+  - Tanmay not in meeting.
+  - Rohit finished task.
+  - Shirsendu messaged in group, working on 376.
+  - Lohan Raju messaged in group.
+  - Neharika not in meeting.
+  - Antarang Sharma was unwell last week, will work this week.
+  - Vinyl finished local test, needs to write test cases.
+  - Manish finished task, GitHub access issue.
+  - Sagarika Patna not in meeting.
+  - Yashaswi Gurram not in meeting.
+  - Vishnu raised PR.
+  - Venkata Sai messaged in group.
+  - Priyanka will raise PR by end of week.
+  - Sandeep will raise by end of week.
+  - Kavya not in meeting.
+  - Pratyush will raise PR by tomorrow.
+  - Saksham will raise PR by EOD.
+  - Nupur almost done, will raise PR this evening.
+  - Atharva working on it, will be done soon.
+  - Sahil will raise PR by evening.
+  - Venkata raised PR.
+  - Sai Koushik messaged in group, will raise PR soon.
+  - Hiren raised PR.
+
+- Task #380 updates:
+  - Vishnu Menon finished.
+  - Soniya finished.
+  - Vaishnavi Tiwari still working.
+  - Prajakta still working.
+  - Gauri not in meeting.
+  - Sai Manvija still working.
+  - Kush Patel raised PR.
+  - Sudhanshu will raise PR soon.
+  - Alekhya working on it, has GitHub issue with raising PR.
+  - Anil not in meeting.
+  - Aishwarya done.
+  - Sai Praneet still working.
+  - Rekha Singh still working.
+  - Siddhanth still working.
+  - Bhavanand still working.
+  - Parth done.
+  - Gauri raised PR.
+  - Anup still working.
+  - Snehal raised PR.
+  - Adarsh and Surabhi done with task.
+  - Purnendu raised PR.
+  - Mahaveer raised PR.
+  - Mohammad Afar raised PR.
+  - Rushikesh raised PR.
+  - Khush Patel raised PR.
+  - Kranthi was recently assigned, not in meeting.
+  - Raj Thakkar was assigned 376, done with it.
+  - Fatema Khan (380) almost done, will raise PR by EOD.
+
+### Action Item:
+
+- Achyuth: PR raised for Task 370.
+
+- Somesh: Raise PR soon for Task 370.
+
+- Tecil: PR raised for Task 370.
+
+- Saachi: Raise PR by EOD for Task 370.
+
+- Siddharth: PR raised for Task 370.
+
+- Tanisha: PR raised for Task 370.
+
+- Viraj: PR raised for Task 370.
+
+- Krupa: Finish Task 370 by Friday.
+
+- Hamsa: Continue working on Task 370.
+
+- Rohit: Task 370 finished.
+
+- Shirsendu: Working on Task 376.
+
+- Antarang Sharma: Work on Task 370 this week.
+
+- Vinyl: Write test cases for Task 370.
+
+- Manish: Resolve GitHub access issue for Task 370.
+
+- Vishnu: PR raised for Task 370.
+
+- Priyanka: Raise PR by end of week for Task 370.
+
+- Sandeep: Raise PR by end of week for Task 370.
+
+- Pratyush: Raise PR by tomorrow for Task 370.
+
+- Saksham: Raise PR by EOD for Task 370.
+
+- Nupur: Raise PR this evening for Task 370.
+
+- Atharva: Complete Task 370 soon.
+
+- Sahil: Raise PR by evening for Task 370.
+
+- Venkata: PR raised for Task 370.
+
+- Sai Koushik: Raise PR soon for Task 370.
+
+- Hiren: PR raised for Task 370.
+
+- Vaishnavi Tiwari: Continue working on Task 380.
+
+- Prajakta: Continue working on Task 380.
+
+- Sai Manvija: Continue working on Task 380.
+
+- Kush Patel: PR raised for Task 380.
+
+- Sudhanshu: Raise PR soon for Task 380.
+
+- Alekhya: Resolve GitHub issue and raise PR for Task 380.
+
+- Sai Praneet: Continue working on Task 380.
+
+- Rekha Singh: Continue working on Task 380.
+
+- Siddhanth: Continue working on Task 380.
+
+- Bhavanand: Continue working on Task 380.
+
+- Gauri: PR raised for Task 380.
+
+- Anup: Continue working on Task 380.
+
+- Snehal: PR raised for Task 380.
+
+- Purnendu: PR raised for Task 380.
+
+- Mahaveer: PR raised for Task 380.
+
+- Mohammad Afar: PR raised for Task 380.
+
+- Rushikesh: PR raised for Task 380.
+
+- Raj Thakkar: Completed Task 376.
+
+- Fatema Khan: Raise PR by EOD for Task 380.
+
+- All volunteers: Fill out task readiness form after completing PRs.
+
+</details>
