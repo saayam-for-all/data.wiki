@@ -2609,3 +2609,137 @@ Sana Desai & Sahil
 - All volunteers: Fill out task readiness form after completing PRs.
 
 </details>
+
+<details>
+
+<summary>Meeting - 10/07/2026</summary>
+
+### Date & Time:
+- 10/07/2026 | 01:00PM PST
+
+### Meeting Lead:
+Sana Desai & Sahil
+
+### Attendees:
+- Lakshman Soma
+- Vaibhav Vinay Ranashoor
+- Nupur Ghosalkar
+- Anish Varma
+- Raj Thakkar
+- Achyuth Undrakonda
+- Ruthwik Dhaipulle
+- Pooja Borade
+- Dhruvin Barot
+- Sindhu Gajulapalli
+- Krupa Panchal
+- Keerthana Devanand
+- Gargee Nimdeo
+- Surabhi Nair
+- Janhavi Chavan
+- Rahul Balasubramani
+- Mahaveer Appini
+- Binyul Bajracharya
+- Harshit Mathur
+- Siddhi Kadekar
+- Gauri Dhanawade
+- Sana Desai
+- Shiv Karthee
+- Sandeep Nelavalli
+- Saachi Bhimanpalli
+- Hamsa Ramachandran
+- Isan Agrawal
+- Aishwarya Ghaiwat
+- Venkata Naveen Chava
+- Saksham Shivansh Gaur
+- Priyanka Settipalli
+- Adarsh Jadhav
+- Pratyush Kalli
+- Harrishkumar Loganathan
+- Sarth
+- Lochan Raju
+- Prajakta Wankhede
+- Muskan Bhatt
+- Sana Desai
+- Anup Balasaheb Pote
+- Kavya Rampalli
+- Sumanth
+- Rekha Rani
+- Gauri Dhanawade
+- Viraj
+- Unmesh Achar
+- Vipul Bodhani
+- Anvitha Sathenapally
+- Somesh Kennedy
+- Sudeepta Bal
+- Unmesh Achar
+- Kush Patel
+- Siddharth Singh
+- Suwathi Raja
+- Akhila Akki
+- Venkata Sai Sumanth Bijjam
+- Siddharth Adhikari
+- Harshit Mathur
+
+### Topics Discussed:
+
+- Volunteers introduced themselves.
+
+- Data Engineering & Analytics team overview:
+
+  - The team works on GitHub issues/tasks.
+  - Tasks are divided among volunteers.
+  - Volunteers work on assigned issues and create PRs.
+  - PRs are validated before being merged.
+
+- Task #422 updates:
+
+  - Multiple volunteers are working on Task #422.
+  - Several volunteers have completed the task and raised PRs.
+  - Newly assigned volunteers were asked to begin working on the task.
+  - The team discussed the limit on the number of volunteers assigned to a task.
+  - Volunteers already working on the task can continue their work.
+
+- Task #416 updates:
+
+  - Task #416 requires AWS access for validation.
+  - Some PRs have already been created.
+  - Validation is currently pending the required access.
+
+- Task #433 – Organization Dashboard:
+
+  - The team discussed Task #433.
+  - The proposed feature involves displaying the distance between a user and an organization.
+  - The calculation may use the user's IP address and the organization's street address.
+
+
+### Action Item:
+
+- New volunteers: Complete the beginner/onboarding task before receiving additional assignments.
+
+- Siddhi: Complete the beginner task and notify Janhavi when finished for a new assignment.
+
+- Lakshman: Follow up regarding the new task assignment.
+
+- Pooja: Follow up regarding the Task #422 assignment.
+
+- Volunteers working on Task #422: Continue working on the task and raise PRs after completion.
+
+- Volunteers working on Task #376: Complete outstanding work and raise/complete PRs.
+
+- Volunteers working on Task #380: Continue development and raise PRs after completion.
+
+- Volunteers assigned to Task #416: Continue once the required validation/access is available.
+
+- Volunteers assigned to Task #433: Continue work according to the task requirements.
+
+- Volunteers experiencing GitHub issues: Share the exact error message or screenshot with the team.
+
+- Janhavi & Himanshu: Assist volunteers experiencing GitHub collaborator/access issues.
+
+- Pooja / DevSecOps: Help investigate recurring GitHub access problems.
+
+- All volunteers: Complete weekly timesheets by Tuesday midnight.
+
+- All volunteers: Attend meetings and provide regular status updates.
+
+</details>
