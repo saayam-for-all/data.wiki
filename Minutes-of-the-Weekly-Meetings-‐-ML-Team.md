@@ -2745,3 +2745,199 @@ Sana Desai & Sahil
 - All volunteers: Attend meetings and provide regular status updates.
 
 </details>
+
+--- 
+
+<details>
+
+<summary>Meeting - 10/06/2026</summary>
+
+### Date & Time:
+- 10/06/2026 | 01:00PM PST
+
+### Meeting Lead:
+Himanshu & Vaibhav
+
+### Team Leads:
+Sana Desai & Sahil
+
+### Attendees:
+- Achyuth Undrakonda
+- Somesh Kennedy
+- Tecil Puzhimel
+- Raj Thakkar
+- Saachi Bhimanpalli
+- Siddharth Adhikari
+- Tanisha Mukherjee
+- Viraj Parmaj
+- Krupa Panchal
+- Hamsa
+- Tanmay Godse
+- Rohit Bhosale
+- Shirsendu Maiti
+- Lochan Raju
+- Neharika Rangineni
+- Antarang Sharma
+- Binyul Bajracharya
+- Manish Patturu
+- Om Sali
+- Sagarika Patha
+- Yashashwi Gurram
+- Vishnu Menon
+- Venkata Sai Sumanth Bijjam
+- Priyanka Setipalli
+- Sandeep
+- Kavya Rampalli
+- Pratyush Kalli
+- Saksham Shivansh Gaur
+- Nupur Ghosalkar
+- Atharva Hundare
+- Sahil Khandelwal
+- Venkat Naveen Chava
+- Sai Koushik
+- Hiren Manani
+- Sai Manvija Cherukuri
+- Soniya Surampudi
+- Vaishnavi Tiwari
+- Shobhit Dixit
+- Gargee Nimdeo
+- Prajakta Wankhede
+- Sudhanshu Kadam
+- Alekhya Dawat
+- Anil Vanteru
+- Aishwarya Ghaiwat
+- Rekha Singh
+- Sai Praneet Reddy Chintala
+- Sarth Patel
+- Siddhanth Rana
+- Bhavanand Jupalli
+- Harshit Mathur
+- Umesh Achar
+- Akansha Boga
+- Parth Drona
+- Anup Pote
+- Adarsh Jadhav
+- Gauri Dhanawde
+- Snehal M
+- Surabhi Nair
+- Purnendu Kale
+- Mahaveer Appini
+- Mohammed Afaan Ansari
+- Rushikesh P Dhumal
+- Khush Patel
+- Kranti Swapna Garapati
+- Fatema
+- Sana Desai
+- Sahil
+- Sugandha Agrawal
+- Janhavi Chavan
+- Ruthwik Dhaipulle
+
+### Topics Discussed:
+
+- Task #376 progress:
+  - Achyuth Undrakonda - Done
+  - Somesh Kennedy - Raise PR
+  - Tecil Puzhimel - Done
+  - Raj Thakkar - Done
+  - Saachi Bhimanpalli - Raise PR
+  - Siddharth Adhikari - Done
+  - Tanisha Mukherjee - Done
+  - Viraj Parmaj - Done
+  - Krupa Panchal - In Progress
+  - Hamsa - Done
+  - Tanmay Godse - Not in the meeting
+  - Rohit Bhosale - Done
+  - Shirsendu Maiti - Working on 376
+  - Lochan Raju - Working on 376
+  - Neharika Rangineni - No update
+  - Antarang Sharma - In Progress
+  - Binyul Bajracharya - In Progress
+  - Manish Patturu - In Progress
+  - Om Sali - In Progress
+  - Sagarika Patha - No update
+  - Yashashwi Gurram - NA
+  - Vishnu Menon - Done
+  - Venkata Sai Sumanth Bijjam - In Progress
+  - Priyanka Setipalli - In Progress
+  - Sandeep - In Progress
+  - Kavya Rampalli - NA
+  - Pratyush Kalli - In Progress
+  - Saksham Shivansh Gaur - In Progress
+  - Nupur Ghosalkar - In Progress
+  - Atharva Hundare - In Progress
+  - Sahil Khandelwal - In Progress
+  - Venkat Naveen Chava - Done
+  - Sai Koushik - In Progress
+  - Hiren Manani - Done
+
+- Task #380 progress:
+  - Sai Manvija Cherukuri - In Progress
+  - Soniya Surampudi - Done
+  - Vishnu Menon - Done
+  - Vaishnavi Tiwari - In Progress
+  - Shobhit Dixit - In Progress
+  - Gargee Nimdeo - NA
+  - Prajakta Wankhede - In Progress (PR Issue)
+  - Sudhanshu Kadam - In Progress
+  - Alekhya Dawat - In Progress (PR Issue)
+  - Anil Vanteru - NA
+  - Aishwarya Ghaiwat - Done
+  - Rekha Singh - In Progress
+  - Sai Praneet Reddy Chintala - In Progress
+  - Sarth Patel - Done
+  - Siddhanth Rana - Done
+  - Bhavanand Jupalli - In Progress
+  - Harshit Mathur - In Progress
+  - Umesh Achar - In Progress
+  - Akansha Boga - In Progress
+  - Parth Drona - Done
+  - Anup Pote - In Progress
+  - Adarsh Jadhav - Done
+  - Gauri Dhanawde - Done
+  - Snehal M - Done
+  - Surabhi Nair - Done
+  - Purnendu Kale - Done
+  - Mahaveer Appini - Done
+  - Mohammed Afaan Ansari - Done
+  - Rushikesh P Dhumal - Done
+  - Khush Patel - Done
+  - Kranti Swapna Garapati - In Progress (NA)
+  - Fatema - Done
+
+### Action Item:
+
+- Somesh Kennedy: Raise PR for Task #376.
+- Saachi Bhimanpalli: Raise PR for Task #376.
+- Krupa Panchal: Continue working on Task #376.
+- Shirsendu Maiti: Continue working on Task #376.
+- Lochan Raju: Continue working on Task #376.
+- Antarang Sharma: Continue working on Task #376.
+- Binyul Bajracharya: Continue working on Task #376.
+- Manish Patturu: Continue working on Task #376.
+- Om Sali: Continue working on Task #376.
+- Venkata Sai Sumanth Bijjam: Continue working on Task #376.
+- Priyanka Setipalli: Continue working on Task #376.
+- Sandeep: Continue working on Task #376.
+- Pratyush Kalli: Continue working on Task #376.
+- Saksham Shivansh Gaur: Continue working on Task #376.
+- Nupur Ghosalkar: Continue working on Task #376.
+- Atharva Hundare: Continue working on Task #376.
+- Sahil Khandelwal: Continue working on Task #376.
+- Sai Koushik: Continue working on Task #376.
+- Sai Manvija Cherukuri: Continue working on Task #380.
+- Vaishnavi Tiwari: Continue working on Task #380.
+- Shobhit Dixit: Continue working on Task #380.
+- Prajakta Wankhede: Resolve PR issue for Task #380.
+- Sudhanshu Kadam: Continue working on Task #380.
+- Alekhya Dawat: Resolve PR issue for Task #380.
+- Rekha Singh: Continue working on Task #380.
+- Sai Praneet Reddy Chintala: Continue working on Task #380.
+- Bhavanand Jupalli: Continue working on Task #380.
+- Harshit Mathur: Continue working on Task #380.
+- Umesh Achar: Continue working on Task #380.
+- Akansha Boga: Continue working on Task #380.
+- Anup Pote: Continue working on Task #380.
+- Kranti Swapna Garapati: Continue working on Task #380.
+
+</details>
