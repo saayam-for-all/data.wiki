@@ -2614,12 +2614,15 @@ Sana Desai & Sahil
 
 <details>
 
-<summary>Meeting - 10/07/2026</summary>
+<summary>Meeting - 10/06/2026</summary>
 
 ### Date & Time:
-- 10/07/2026 | 01:00PM PST
+- 10/06/2026 | 01:00PM PST
 
 ### Meeting Lead:
+Himanshu & Vaibhav
+
+### Team Leads:
 Sana Desai & Sahil
 
 ### Attendees:
@@ -2661,40 +2664,72 @@ Sana Desai & Sahil
 - Lochan Raju
 - Prajakta Wankhede
 - Muskan Bhatt
-- Sana Desai
 - Anup Balasaheb Pote
 - Kavya Rampalli
 - Sumanth
 - Rekha Rani
-- Gauri Dhanawade
 - Viraj
 - Unmesh Achar
 - Vipul Bodhani
 - Anvitha Sathenapally
 - Somesh Kennedy
 - Sudeepta Bal
-- Unmesh Achar
 - Kush Patel
 - Siddharth Singh
 - Suwathi Raja
 - Akhila Akki
 - Venkata Sai Sumanth Bijjam
 - Siddharth Adhikari
-- Harshit Mathur
+- Somesh Kennedy
+- Tecil Puzhimel
+- Tanisha Mukherjee
+- Tanmay Godse
+- Rohit Bhosale
+- Shirsendu Maiti
+- Neharika Rangineni
+- Antarang Sharma
+- Manish Patturu
+- Om Sali
+- Sagarika Patha
+- Yashashwi Gurram
+- Vishnu Menon
+- Sandeep
+- Sai Koushik
+- Hiren Manani
+- Sai Manvija Cherukuri
+- Soniya Surampudi
+- Vaishnavi Tiwari
+- Shobhit Dixit
+- Sudhanshu Kadam
+- Alekhya Dawat
+- Anil Vanteru
+- Rekha Singh
+- Sai Praneet Reddy Chintala
+- Sarth Patel
+- Siddhanth Rana
+- Bhavanand Jupalli
+- Akansha Boga
+- Parth Drona
+- Snehal M
+- Purnendu Kale
+- Mohammed Afaan Ansari
+- Rushikesh P Dhumal
+- Khush Patel
+- Kranti Swapna Garapati
+- Fatema
+- Sugandha Agrawal
 
 ### Topics Discussed:
 
 - Volunteers introduced themselves.
 
 - Data Engineering & Analytics team overview:
-
   - The team works on GitHub issues/tasks.
   - Tasks are divided among volunteers.
   - Volunteers work on assigned issues and create PRs.
   - PRs are validated before being merged.
 
 - Task #422 updates:
-
   - Multiple volunteers are working on Task #422.
   - Several volunteers have completed the task and raised PRs.
   - Newly assigned volunteers were asked to begin working on the task.
@@ -2702,138 +2737,14 @@ Sana Desai & Sahil
   - Volunteers already working on the task can continue their work.
 
 - Task #416 updates:
-
   - Task #416 requires AWS access for validation.
   - Some PRs have already been created.
   - Validation is currently pending the required access.
 
 - Task #433 – Organization Dashboard:
-
   - The team discussed Task #433.
   - The proposed feature involves displaying the distance between a user and an organization.
   - The calculation may use the user's IP address and the organization's street address.
-
-
-### Action Item:
-
-- New volunteers: Complete the beginner/onboarding task before receiving additional assignments.
-
-- Siddhi: Complete the beginner task and notify Janhavi when finished for a new assignment.
-
-- Lakshman: Follow up regarding the new task assignment.
-
-- Pooja: Follow up regarding the Task #422 assignment.
-
-- Volunteers working on Task #422: Continue working on the task and raise PRs after completion.
-
-- Volunteers working on Task #376: Complete outstanding work and raise/complete PRs.
-
-- Volunteers working on Task #380: Continue development and raise PRs after completion.
-
-- Volunteers assigned to Task #416: Continue once the required validation/access is available.
-
-- Volunteers assigned to Task #433: Continue work according to the task requirements.
-
-- Volunteers experiencing GitHub issues: Share the exact error message or screenshot with the team.
-
-- Janhavi & Himanshu: Assist volunteers experiencing GitHub collaborator/access issues.
-
-- Pooja / DevSecOps: Help investigate recurring GitHub access problems.
-
-- All volunteers: Complete weekly timesheets by Tuesday midnight.
-
-- All volunteers: Attend meetings and provide regular status updates.
-
-</details>
-
---- 
-
-<details>
-
-<summary>Meeting - 10/06/2026</summary>
-
-### Date & Time:
-- 10/06/2026 | 01:00PM PST
-
-### Meeting Lead:
-Himanshu & Vaibhav
-
-### Team Leads:
-Sana Desai & Sahil
-
-### Attendees:
-- Achyuth Undrakonda
-- Somesh Kennedy
-- Tecil Puzhimel
-- Raj Thakkar
-- Saachi Bhimanpalli
-- Siddharth Adhikari
-- Tanisha Mukherjee
-- Viraj Parmaj
-- Krupa Panchal
-- Hamsa
-- Tanmay Godse
-- Rohit Bhosale
-- Shirsendu Maiti
-- Lochan Raju
-- Neharika Rangineni
-- Antarang Sharma
-- Binyul Bajracharya
-- Manish Patturu
-- Om Sali
-- Sagarika Patha
-- Yashashwi Gurram
-- Vishnu Menon
-- Venkata Sai Sumanth Bijjam
-- Priyanka Setipalli
-- Sandeep
-- Kavya Rampalli
-- Pratyush Kalli
-- Saksham Shivansh Gaur
-- Nupur Ghosalkar
-- Atharva Hundare
-- Sahil Khandelwal
-- Venkat Naveen Chava
-- Sai Koushik
-- Hiren Manani
-- Sai Manvija Cherukuri
-- Soniya Surampudi
-- Vaishnavi Tiwari
-- Shobhit Dixit
-- Gargee Nimdeo
-- Prajakta Wankhede
-- Sudhanshu Kadam
-- Alekhya Dawat
-- Anil Vanteru
-- Aishwarya Ghaiwat
-- Rekha Singh
-- Sai Praneet Reddy Chintala
-- Sarth Patel
-- Siddhanth Rana
-- Bhavanand Jupalli
-- Harshit Mathur
-- Umesh Achar
-- Akansha Boga
-- Parth Drona
-- Anup Pote
-- Adarsh Jadhav
-- Gauri Dhanawde
-- Snehal M
-- Surabhi Nair
-- Purnendu Kale
-- Mahaveer Appini
-- Mohammed Afaan Ansari
-- Rushikesh P Dhumal
-- Khush Patel
-- Kranti Swapna Garapati
-- Fatema
-- Sana Desai
-- Sahil
-- Sugandha Agrawal
-- Janhavi Chavan
-- Ruthwik Dhaipulle
-
-### Topics Discussed:
 
 - Task #376 progress:
   - Achyuth Undrakonda - Done
@@ -2907,37 +2818,92 @@ Sana Desai & Sahil
 
 ### Action Item:
 
+- New volunteers: Complete the beginner/onboarding task before receiving additional assignments.
+
+- Siddhi: Complete the beginner task and notify Janhavi when finished for a new assignment.
+
+- Lakshman: Follow up regarding the new task assignment.
+
+- Pooja: Follow up regarding the Task #422 assignment.
+
 - Somesh Kennedy: Raise PR for Task #376.
+
 - Saachi Bhimanpalli: Raise PR for Task #376.
+
 - Krupa Panchal: Continue working on Task #376.
+
 - Shirsendu Maiti: Continue working on Task #376.
+
 - Lochan Raju: Continue working on Task #376.
+
 - Antarang Sharma: Continue working on Task #376.
+
 - Binyul Bajracharya: Continue working on Task #376.
+
 - Manish Patturu: Continue working on Task #376.
+
 - Om Sali: Continue working on Task #376.
+
 - Venkata Sai Sumanth Bijjam: Continue working on Task #376.
+
 - Priyanka Setipalli: Continue working on Task #376.
+
 - Sandeep: Continue working on Task #376.
+
 - Pratyush Kalli: Continue working on Task #376.
+
 - Saksham Shivansh Gaur: Continue working on Task #376.
+
 - Nupur Ghosalkar: Continue working on Task #376.
+
 - Atharva Hundare: Continue working on Task #376.
+
 - Sahil Khandelwal: Continue working on Task #376.
+
 - Sai Koushik: Continue working on Task #376.
+
 - Sai Manvija Cherukuri: Continue working on Task #380.
+
 - Vaishnavi Tiwari: Continue working on Task #380.
+
 - Shobhit Dixit: Continue working on Task #380.
+
 - Prajakta Wankhede: Resolve PR issue for Task #380.
+
 - Sudhanshu Kadam: Continue working on Task #380.
+
 - Alekhya Dawat: Resolve PR issue for Task #380.
+
 - Rekha Singh: Continue working on Task #380.
+
 - Sai Praneet Reddy Chintala: Continue working on Task #380.
+
 - Bhavanand Jupalli: Continue working on Task #380.
+
 - Harshit Mathur: Continue working on Task #380.
+
 - Umesh Achar: Continue working on Task #380.
+
 - Akansha Boga: Continue working on Task #380.
+
 - Anup Pote: Continue working on Task #380.
+
 - Kranti Swapna Garapati: Continue working on Task #380.
+
+- Volunteers working on Task #422: Continue working on the task and raise PRs after completion.
+
+- Volunteers assigned to Task #416: Continue once the required validation/access is available.
+
+- Volunteers assigned to Task #433: Continue work according to the task requirements.
+
+- Volunteers experiencing GitHub issues: Share the exact error message or screenshot with the team.
+
+- Janhavi & Himanshu: Assist volunteers experiencing GitHub collaborator/access issues.
+
+- Pooja / DevSecOps: Help investigate recurring GitHub access problems.
+
+- All volunteers: Complete weekly timesheets by Tuesday midnight.
+
+- All volunteers: Attend meetings and provide regular status updates.
 
 </details>
