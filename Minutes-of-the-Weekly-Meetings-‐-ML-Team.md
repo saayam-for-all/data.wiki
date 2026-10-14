@@ -2907,3 +2907,277 @@ Sana Desai & Sahil
 - All volunteers: Attend meetings and provide regular status updates.
 
 </details>
+
+---
+
+<details>
+
+<summary>Meeting - 10/13/2026</summary>
+
+### Date & Time:
+- 10/13/2026 | 01:00PM PST
+
+### Meeting Lead:
+Hamsa Ramachandran
+
+### Team Leads:
+Sana Desai & Sahil
+
+### Attendees:
+- Vishnu
+- Akhila Akki
+- Adarsh Jadhav
+- Anil Vanteru
+- Anish Varma
+- Sam
+- Sugandha Agrawal
+- Anusha Dusakanti
+- Divya Gunjan
+- Fatima
+- Harshit Mathur
+- Himanshu Pant
+- Hiren Manani
+- Keerthana Devanand
+- Keith
+- Vignesh Sridhar
+- Kush Patel
+- Lochan Raju
+- Krupa Panchal
+- Manish Patturu
+- Prajakta Wankhede
+- Rekha Rani
+- Rushikesh P Dhumal
+- Sakshi
+- Sandeep Nelavalli
+- Dhruvin Barot
+- Shobhit Dixit
+- Siddhant
+- Umesh Achar
+- Lohit
+- Venkata Sai
+- Vishnu Menon
+- Achyuth Undrakonda
+- Aishwarya Ghaiwat
+- Akanksha Boga
+- Anu
+- Anup Balasaheb Pote
+- Atharva Hundare
+- Gauri Dhanawade
+- Nitish Adla
+- Pratyush Kalli
+- Raj Thakkar
+- Rohit Bhosale
+- Sai Koushik
+- Sai Manvija Cherukuri
+- Sonia
+- Swathi Ramesh
+- Sudhanshu Kadam
+- Tanisha Mukherjee
+- Tanmay Godse
+- Viraj Parmaj
+- Yeshasvi
+- Rishti
+- Gaurav
+- A.Harini
+- Siddhi Kadekar
+- Harrishkumar Loganathan
+- Abdul Mannan Shaik
+- Mahaveer Appini
+- Somesh Kennedy
+- Sati
+- Snehal Mule
+- Parth Drona
+- Pooja Borade
+- Nupur Ghosalkar
+- Purnendu Kale
+- Praneet Reddy
+- Mohammed Afaan Ansari
+- Surabhi Nair
+- Vipul Podhani
+- Janhavi Chavan
+- Ruthwik Dhaipulle
+
+### Topics Discussed:
+
+- New volunteers introduced themselves:
+  - Vishnu - Completed master's in data science, 2026 graduate. Worked as a research assistant at UMass Dartmouth. Experience in machine learning and forecasting projects. Fresher with research experience.
+  - Akhila Akki - First meeting. Completed master's at Florida Atlantic University. Did a 6-month internship in Python full stack development in India. Interested in machine learning.
+
+- Hamsa provided an overview of SIAM:
+  - SIAM for All is a nonprofit organization connecting people who need help with volunteers and organizations willing to provide that help.
+  - The data team builds backend APIs and Lambda functions that power dashboards to monitor platform performance.
+  - Four main dashboards: Request, KPI, Beneficiary, and Volunteer.
+
+- Important reminders for all volunteers:
+  - New volunteers must complete beginner tasks before being assigned actual tasks.
+  - Attending Tuesday scrum calls is mandatory. Skipping more than two consecutive meetings may result in removal from the org.
+  - If unable to attend, inform the group and provide task updates.
+  - Tasks assigned should be completed within a week. If unable, mention the reason.
+  - Filling timesheets every week is mandatory. Deadline is Tuesday night. Posted in the SE3 organization group.
+  - Failure to complete tasks or fill timesheets on time will reflect in relieving letters.
+  - For task-related doubts, reach out to team leads Sana and Sahil.
+  - For access-related issues, reach out to project managers Janhavi and Ruthwik.
+  - Once assigned task is done, request a new task using the form in the group or description.
+  - General queries can be posted in the group.
+
+- Task #422 progress:
+  - Adarsh Jadhav - Already raised PR.
+  - Anil Vanteru - Present.
+  - Anish Varma - Still working, will raise PR by tonight.
+  - Anusha Dusakanti - Already raised.
+  - Divya Gunjan - Present.
+  - Fatima - Raised PR.
+  - Harshit Mathur - Working on task, will raise PR by EOD today.
+  - Himanshu - Working on Task #416 (archival pipeline), not 422. Waiting on Pallavi to create watermark and logs tables. Will demo to Rao on Thursday.
+  - Hiren Manani - Working on task, will raise PR by today.
+  - Keerthana Devanand - Requested task clarification for 422.
+  - Keith - Has doubts about profanity API, clarifying with Vignesh.
+  - Kush Patel - Raised PR.
+  - Krupa Panchal - Almost done, will raise PR by tonight or tomorrow. Had blockers clarified by Vignesh.
+  - Manish Patturu - Raised PR.
+  - Prajakta Wankhede - Raised PR.
+  - Rekha Rani - Working on task, was unwell last week, will be done by tomorrow or day after.
+  - Rushikesh P Dhumal - Still working, will raise PR by tomorrow.
+  - Sakshi - Raised PR, will request new task today.
+  - Sandeep Nelavalli - Working on task, will raise PR by tomorrow EOD.
+  - Dhruvin Barot - Still working, will try to raise PR by 12.
+  - Shobhit Dixit - Working on task, will raise PR this week.
+  - Siddhant - Raised PR.
+  - Umesh Achar - Raised PR.
+  - Lohit - Not in meeting.
+  - Venkata Sai - Already raised PR.
+  - Vishnu Menon - Was not aware of assignment, had completed 380 and 376. Will start working on 422 now.
+  - Vipul Podhani - Completed 422 last week, raised PR. Recently assigned 506, will start working.
+  - Pooja Borade - Raised PR for 422 and 506.
+  - Nupur Ghosalkar - Raised PR for 422 and 506.
+  - Purnendu Kale - Completed 482 and raised PR.
+  - Snehal Mule - Raised PR for 422 and 506. Currently working on 482.
+  - Parth Drona - Raised PR for 506 and 433.
+  - Mohammed Afaan Ansari - Completed 482, raised PR.
+  - Praneet Reddy - Raised PR for 506 and 433.
+  - Sudhanshu Kadam - Raised PR for 506 and 380.
+
+- Task #433 progress:
+  - Achyuth Undrakonda - Raised PR (not in meeting).
+  - Aishwarya Ghaiwat - Having GitHub access issues, partial access only. Cannot raise PR for frontend.
+  - Akanksha Boga - Raised PR (messaged).
+  - Anu - Raised PR.
+  - Anup Balasaheb Pote - PR reviewed, will connect after meeting.
+  - Atharva Hundare - Almost finished, will raise PR by EOD.
+  - Gauri Dhanawade - In progress, will raise PR by tomorrow.
+  - Nitish Adla - No update.
+  - Pratyush Kalli - No update.
+  - Raj Thakkar - Messaged update.
+  - Rohit Bhosale - Working on 422 not 433.
+  - Sai Koushik - Started 433 yesterday, will complete by today or tomorrow.
+  - Sai Manvija Cherukuri - Raised PR.
+  - Sonia - No update.
+  - Swathi Ramesh - Completed task but no GitHub access. Submitted form again.
+  - Sudhanshu Kadam - Working on it, will raise PR by today or tomorrow.
+  - Tanisha Mukherjee - Raised PR.
+  - Tanmay Godse - No update.
+  - Viraj Parmaj - Raised PR.
+  - Vishnu Menon - Was not notified about 433 assignment. Now has two tasks (422 and 433). Told to work on 422.
+  - Yeshasvi - No update.
+  - Rishti - No update.
+  - Gaurav - No update.
+  - A.Harini - Working on 380, could not trace PR, has GitHub issues.
+  - Siddhi Kadekar - Completed beginner task, needs GitHub access.
+  - Harrishkumar Loganathan - No update.
+  - Abdul Mannan Shaik - No update.
+  - Mahaveer Appini - Raised PR for 422. Assigned 482 day before yesterday, will start working.
+  - Somesh Kennedy - Assigned 482 two days back, in progress.
+  - Sati - Assigned 506 yesterday, raised PR. Also assigned 422 last week, will continue working.
+  - Vipul Podhani - Recently assigned 506, will start working.
+
+- Sugandha raised concern about too many volunteers assigned to Task #422. Sana explained there are 90 volunteers and only 4 active tasks, so assignments were distributed. New tasks have been created this week. Sugandha requested a meeting to discuss task allocation, and Sana agreed to convene a meeting on Friday or Wednesday.
+
+- Sana requested team members to join the Thursday scrum meeting where Himanshu will demo the pipeline for moving data from database to S3 bucket.
+
+- Sana asked volunteers to post queries in the group so others with similar issues can benefit.
+
+- Discussion on Task #482 (Emergency Contact API):
+  - Task displays emergency contact details based on user's IP address and location.
+  - Vaibhav explained the API takes IP address from user interface, calculates coordinates, and displays emergency contact details.
+  - Testing requires volunteers from different locations to log in and verify emergency contacts for their area.
+  - Sugandha suggested using volunteers from different parts of US and India for testing.
+  - Vaibhav will update GitHub issue with API endpoints and testing instructions.
+
+- Discussion on Geospatial team:
+  - Sana asked who is the lead of Geospatial team.
+  - Sugandha said Arshiya has not been active and has not done even one task. Advised not to rely on her.
+  - Volunteers from Python/data engineering team interested in helping can reach out to Sana.
+
+- Sana asked Sugandha about AWS VPN service for testing different locations. Sugandha said they don't have that yet and it's an early phase of SIAM.
+
+- New volunteer asked how to get assigned new tasks. Sana explained to fill out the new task form in the data group description. Also noted the volunteer is only on Slack, not WhatsApp. Sana will add them to the WhatsApp group.
+
+- Sugandha emphasized the need for more tasks as there are 65-70 volunteers. Sana mentioned dashboards planned including Donor Dashboard and CloudWatch Dashboard. Sugandha requested a meeting with new leads and Janhavi to discuss creating more tasks. Sana will conduct a meeting on Friday.
+
+- Sugandha reiterated rules: timesheets are mandatory, and missing more than two consecutive meetings without informing will result in removal from the group, which will affect future verification requests.
+
+- Sugandha opened the forum for interview experiences and job market discussion.
+
+### Action Item:
+
+- Vishnu and Akhila: Complete beginner tasks and go through the data team WhatsApp group description.
+
+- Anish Varma: Raise PR for Task #422 by tonight.
+
+- Harshit Mathur: Raise PR for Task #422 by EOD today.
+
+- Himanshu: Complete pipeline once Pallavi creates watermark and logs tables. Demo to Rao on Thursday.
+
+- Hiren Manani: Raise PR for Task #422 by today.
+
+- Keith: Clarify doubts about profanity API with Vignesh.
+
+- Krupa Panchal: Raise PR for Task #422 by tonight or tomorrow.
+
+- Rekha Rani: Complete Task #422 by tomorrow or day after.
+
+- Rushikesh P Dhumal: Raise PR for Task #422 by tomorrow.
+
+- Sakshi: Request new task after raising PR.
+
+- Sandeep Nelavalli: Raise PR for Task #422 by tomorrow EOD.
+
+- Dhruvin Barot: Raise PR for Task #422 by 12.
+
+- Shobhit Dixit: Raise PR for Task #422 this week.
+
+- Vishnu Menon: Work on Task #422 (not 433).
+
+- Vipul Podhani: Start working on Task #506.
+
+- Snehal Mule: Complete Task #482.
+
+- Aishwarya Ghaiwat: Send screenshot of GitHub access issue to group.
+
+- Swathi Ramesh: Waiting for GitHub access, completed Task #433.
+
+- Siddhi Kadekar: Waiting for GitHub access, completed beginner task.
+
+- A.Harini: Resolve GitHub issues for Task #380.
+
+- Mahaveer Appini: Start working on Task #482.
+
+- Somesh Kennedy: Continue working on Task #482.
+
+- Sati: Continue working on Task #422, raise PR by EOD or tomorrow.
+
+- Vaibhav: Update GitHub issue for Task #482 with API endpoints and testing instructions.
+
+- Sana: Add new volunteer to WhatsApp data group. Convene a meeting on Friday or Wednesday to discuss task allocation with Sugandha, Janhavi, and Hamsa.
+
+- All volunteers: Join Thursday scrum meeting for Himanshu's pipeline demo.
+
+- All volunteers: Post queries in the group so others can benefit.
+
+- All volunteers: Complete weekly timesheets by Tuesday midnight.
+
+- All volunteers: Attend Tuesday scrum calls regularly. If unable to attend, inform the group.
+
+- Volunteers interested in Geospatial/Communications work: Reach out to Sana.
+
+</details>
