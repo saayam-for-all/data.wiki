@@ -3404,3 +3404,171 @@ Sana Desai & Sahil
 - Communicate blockers and access issues to the appropriate team leads.
 
 </details>
+
+---
+
+ <details>
+<summary>Meeting - 11/03/2026</summary>
+
+### Date & Time:
+- 11/03/2026 | 1.00 PM PST
+
+### Meeting Lead:
+- Sana Desai
+
+### Host:
+- Janhavi Chavan
+
+### Team Leads:
+- Sana Desai – Data Engineering
+- Rohit – Data Analytics
+- Himanshu Pant – Data Engineering support
+
+### Attendees:
+- Janhavi Chavan
+- Praneet Reddy
+- Suwathi Raja
+- Anup Balasaheb Pote
+- Sana Desai
+- Viraj
+- Sandeep Nelavalli
+- Tanisha Mukherjee
+- Himanshu Pant
+- Fatema Khan
+- Siddhanth Rana
+- Dhruvin Barot
+- Aishwarya Ghaiwat
+- Unmesh Achar
+- Rahul Balasubramani
+- Sai Koushik
+- Siddharth Singh
+- Keerthana Devanand
+- Mahaveer Appini
+- Nitish Adla
+- Shritin Shetty
+- Hamsa Ramachandran
+- Krupa Panchal
+- Sahil
+- Rohit
+- Tejaswini Kulkarni
+- Vishnu S
+- Kush Patel
+- Kavya Rampall
+- Sugandha Agrawal
+- Hariom Sahu
+- Mohammed Afaan Mohammed Arif Ansari
+- Gaurav Acharya
+- Muskan Bhatt
+- Saachi Bhimanpalli
+- Sai Akash Thota
+- Pavan Chandramouleswara
+- Rekha Rani
+- Shobhit Dixit
+- Kranthi Swapna Garapati
+- Vishnu K Menon
+- Jeneel Panchal
+- Pratyush Kalli
+- Surabhi Nair
+- Saksham Shivansh Gaur
+- Snehal
+
+### Topics Discussed:
+
+- Team Reorganization and Leadership:
+  - Ritvik is handling the Geospatial team, while Janhavi is managing the Data team.
+  - Janhavi was asked to mentor the new project managers for the Geospatial and Communication teams.
+  - Sana led the Data Engineering updates, and Rohit handled Data Analytics updates.
+  - The team discussed its current membership of approximately 36–37 members.
+
+- Microservices and New Team Members:
+  - Two additional Python-based microservices were announced: Communication and Spatial.
+  - The team was encouraged to learn about LLMs for future agent-based services.
+  - Shruti Shetty was welcomed to the team.
+  - Tejaswini Kulkarni shared that she had joined two weeks earlier and completed her beginner task.
+
+- Data Engineering and Analytics Updates:
+  - The Data Analytics team is working on backend APIs and Lambda functions.
+  - Responses are being stored in JSON format for the UI team to display on dashboards.
+  - Dashboards include Request KPI, Beneficiary, Volunteer, and Organization dashboards.
+  - The Data Engineering team is working on periodically storing request tables in S3.
+  - Sana emphasized timely timesheet submissions with accurate task IDs and descriptions.
+
+- Access Issues and Task Progress:
+  - Vishnu reported ongoing AWS and GitHub access issues affecting code submissions.
+  - Janhavi agreed to follow up with Kapil from Deepseek Ops.
+  - Team members shared updates on Tasks 1, 2, and 3.
+  - Several volunteers reported completing or raising PRs for their assigned tasks.
+
+- Task 3 Progress:
+  - Krupa requested clarification on including test cases in the PR description.
+  - Shobhit, Unmesh, Praneet, and other volunteers confirmed their progress on Task 3.
+  - Volunteers were asked to raise their PRs within the agreed timelines.
+
+- **PR Reviews and New Task Assignments:
+  - Himanshu discussed reviewing PRs for Task 1 and testing Sumanth's merged PR for Task 2.
+  - Task 4 requires cleanup of records from the table.
+  - Task 5 will be assigned after Task 4 is completed and requires thorough validation and testing.
+  - Task 6 is independent of Task 5 and focuses on reconciliation number verification.
+  - Tasks 8 and 9 depend on Task 5 being completed.
+
+- Documentation and Career Discussion:
+  - Volunteers shared updates on documentation tasks and PR submissions.
+  - Sana instructed volunteers not to close tasks immediately after creating PRs.
+  - The team discussed upcoming API-related tasks.
+  - Jeneel shared interview experiences and discussed job-market challenges.
+  - Sugandha encouraged volunteers to maintain confidence in their skills and consider opportunities in other countries.
+
+### Action Items:
+
+- Anup:
+  - Complete documentation for the assigned task and raise a PR.
+
+- Himanshu:
+  - Review PRs for Task 1 and add comments or close the task as appropriate.
+  - Test Sumanth's merged PR for Task 2 and follow up on any issues.
+  - Coordinate with Pallavi to delete the required records as part of Task 4 cleanup.
+  - Start assigning Task 5 to volunteers after Task 4 is completed.
+
+- Janhavi:
+  - Mentor the Geospatial and Communication project managers on setting up their team groups and processes.
+  - Ensure team descriptions include meeting links and access forms.
+  - Coordinate with Ritvik to identify one additional volunteer to support the Data team.
+  - Assign new tasks to volunteers who have completed their current assignments.
+  - Follow up with Kapil regarding Vishnu's AWS and GitHub access issues.
+
+- Kranthi:
+  - Complete the documentation task within the next two days.
+
+- Krupa:
+  - Continue working on Task 3.
+  - Include test cases in the PR description when raising the PR.
+
+- Mohammed:
+  - Raise the PR by the end of the day.
+
+- Praneet:
+  - Raise a PR for Task 3 this week.
+
+- Pratyush:
+  - Raise a PR for the current task by tomorrow.
+
+- Sana:
+  - Provide Aishwarya with an Excel sheet for drafting.
+
+- Shobhit:
+  - Continue working on Task 3 this week.
+
+- Sudeepta:
+  - Raise a PR for the current task by today or tomorrow.
+
+- Unmesh:
+  - Complete Task 3 by the end of the week.
+
+- All Volunteers:
+  - Submit timesheets on time with accurate task IDs and descriptions.
+  - Post task updates in the Data team channel.
+  - Contact Janhavi or Ritvik for new task assignments or access-related issues.
+  - Include comments or explanations in PR descriptions to clarify implementation and assumptions.
+  - Ensure thorough validation and testing before committing code for Task 5.
+
+</details>
