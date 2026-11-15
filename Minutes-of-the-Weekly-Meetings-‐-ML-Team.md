@@ -3181,3 +3181,224 @@ Sana Desai & Sahil
 - Volunteers interested in Geospatial/Communications work: Reach out to Sana.
 
 </details>
+
+<details>
+
+<summary> Meeting - 10/27/2026 </summary>
+
+### Date & Time: 1.00 PM PST & 10/27/2026.
+
+### Meeting Lead:
+
+Hamsa Ramachandran
+
+### Host:
+
+Janhavi Chavan
+
+### Team Leads:
+
+Sana Desai & Sahil
+
+### Attendees:
+
+- Janhavi Chavan
+- Rekha Rani
+- Sudeepta Bal
+- Suwathi Raja
+- Pooja Borade
+- Rushikesh Pandurang Dhumal
+- Siddharth Shivprasad Adhikari
+- Vaibhav Ranshoor
+- Sai Manvija Cherukuri
+- Vighnesh Sridhar
+- Alekhya Dawat
+- Vipul
+- Hariom Kamtaprasad Sahu
+- Sugandha Agrawal
+- Snehal Mule
+- Surabhi Nair
+- Sai Koushik Desagani
+- Rushikesh Deshpande
+- Kush Patel
+- Sana Desai
+- Krupa Panchal
+- Keerthana Devanand
+- Dhruvin Barot
+- Saksham Shivansh Gaur
+- Tanisha Mukherjee
+- Parth Drona
+- Mohammed Afaan Mohammed Arif Ansari
+- Swapna
+- Anish Varma
+- Mahaveer Appini
+- Viraj
+- Ruthwik Dhaipulle
+- Unmesh Achar
+- Aishwarya Ghaiwat
+- Sathwik Matcha
+
+### Topics Discussed:
+
+- Data Engineering Team Overview:
+
+- Hamsa introduced the Data Engineering team's responsibilities, including building backend APIs and AWS Lambda functions for SIAM for All   
+  dashboards.
+
+- The team works on backend development using Python and AWS Lambda.
+
+- The team discussed the importance of coordination, task tracking, and communication among volunteers.
+
+- Important Guidelines for Volunteers:
+
+- New volunteers must complete beginner tasks before receiving actual project tasks.
+
+- Attendance at Tuesday Scrum calls is mandatory.
+
+- Volunteers must inform the team if they cannot attend meetings and provide task updates.
+
+- Weekly timesheets must be submitted on time.
+
+- Volunteers should communicate task-related questions to their respective team leads.
+
+- Access-related issues should be reported to the project managers.
+
+- Volunteers should request new tasks after completing their current assignments.
+
+- Documentation Tasks:
+
+- Sana introduced new documentation tasks for the Volunteer Dashboard and other dashboards.
+
+- Volunteers were asked to document existing functionality and maintain proper records.
+
+- Updated code is available in the test branch for review.
+
+- Data Pipeline Task Breakdown:
+
+- Himanshu explained seven newly created Data Engineering tasks following discussions about optimizing the data pipeline.
+
+- The tasks include:
+
+- Filtering and mapping required columns.
+
+- Joining tables using AWS Lambda functions.
+
+- Converting hexadecimal location data into text format.
+
+- Cleaning up existing Lambda functions and S3 files.
+
+- Implementing PII removal from the description column.
+
+- Reconciliation-related work.
+
+- Generating mock data.
+
+- The tasks are dependent on one another, and volunteers should complete the initial tasks before moving to the subsequent tasks.
+
+- Tasks 3–7 will be allocated after the required dependencies are completed.
+
+- Task Progress and Volunteer Updates:
+
+- Volunteers provided updates on Tasks 1 and 2.
+
+- Several volunteers confirmed that they were working on their assigned tasks and would raise PRs by the agreed deadlines.
+
+- Some volunteers had already raised PRs and were waiting for review.
+
+- Vipul had already raised a PR for Task 1, which Janhavi will review.
+
+- Siddharth is working on Task 5742.
+
+- Somesh is working on Task 5872.
+
+- Tejaswini will continue working on Task 604.
+
+- Lambda Function Naming Convention:
+
+- Sugandha requested an updated Excel sheet containing the Lambda functions used by the Data Analytics and Data Engineering teams.
+
+- The team discussed introducing team-based naming conventions for better identification and traceability.
+
+- Sana and Sahil will coordinate the Excel sheet update and gradually implement the naming changes.
+
+- The team noted that renaming Lambda functions requires deleting and recreating them.
+
+- QA Team Volunteer Requirements:
+
+- Sana mentioned that the QA team requires additional volunteers.
+
+- A poll will be shared to identify interested volunteers.
+
+- Sugandha will provide a brief introduction to the QA team's responsibilities once the poll is completed.
+
+- Access and Coordination:
+
+- Sahil asked volunteers to report any access-related issues.
+
+- Volunteers were reminded to communicate blockers and task updates through the appropriate team channels.
+
+- The team emphasized using consistent naming conventions and maintaining updated documentation.
+
+### Action Items:
+
+- Bhavanand: Push PR for Task 1 by end of day.
+
+- Dhruvin: Raise PR for Task 2 by the end of this week.
+
+- Janhavi:
+
+- Allocate remaining Data Engineering tasks (Tasks 3–7) to volunteers once dependencies are completed.
+
+- Check volunteer availability and assign volunteers to Task 7 (mock data).
+
+- Review Vipul's PR for Task 1.
+
+- Krupa: Complete Task 1 by tomorrow or the following day afternoon.
+
+- Nitish: Work on Task 2 and try to raise PR by this weekend.
+
+- Nupur: Raise PR for Task 1 by tomorrow.
+
+- Rahul: Raise PR for Task 2 by end of day.
+
+- Rounak: Raise PR for Task 2 by tomorrow.
+
+- Sahil:
+
+- Merge the updated code for the size and contribution section of the Organization Dashboard.
+
+- Review the Size and Contribution Dashboard APIs.
+
+- Gradually update Lambda function names according to the team-based naming convention, starting with the Excel sheet.
+
+- Saksham: Raise PR for Task 1 by tomorrow.
+
+- Siddharth: Work on Task 5742.
+
+- Somesh: Raise PR for Task 5872.
+
+- Sugandha: Provide an introduction to the QA team's work once the volunteer poll is completed.
+
+- Tejaswini: Continue working on Task 604.
+
+- Vipul: Janhavi to review the PR already raised for Task 1.
+
+- Himanshu: Complete Task 4 (cleanup of existing Lambda functions and S3 files) after Tasks 1, 2, and 3 are completed.
+
+- Sana:
+
+- Update the Excel sheet containing Lambda functions for Data Analytics and Data Engineering.
+
+- Post a poll to identify volunteers interested in joining the QA team.
+
+- All Volunteers:
+
+- Attend mandatory Scrum calls.
+
+- Submit weekly timesheets on time.
+
+- Provide regular updates on assigned tasks.
+
+- Communicate blockers and access issues to the appropriate team leads.
+
+</details>
