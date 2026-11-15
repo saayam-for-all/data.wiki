@@ -3572,3 +3572,99 @@ Sana Desai & Sahil
   - Ensure thorough validation and testing before committing code for Task 5.
 
 </details>
+
+---
+
+ <details>
+<summary>Meeting - 11/10/2026</summary>
+
+### Date & Time:
+- 11/10/2026 | 1.00 PM PST
+
+### Meeting Lead:
+- Sahil
+
+### Host:
+- Janhavi Chavan
+
+### Team Lead:
+- Sahil
+
+### Attendees:
+- Janhavi Chavan
+- Akanksha Boga
+- Sai Manvija Cherukuri
+- Unmesh Achar
+- Tanisha Mukherjee
+- Aishwarya Ghaiwat
+- Prajakta Wankhede
+- Saachi Bhimanpalli
+- Shirsendu Maiti
+- Kush Patel
+- Rushikesh Deshpande
+- Rushikesh Pandurang Dhumal
+- Siddharth Singh
+- Pratyush Kalli
+- Adarsh Jadhav
+- Hariom Sahu
+- Sai Akash Thota
+- Mohammed Afaan Mohammed Arif Ansari
+- Alekhya Dawat
+- Swapna
+- Hamsa Ramachandran
+- Krupa Panchal
+- Sugandha Agrawal
+- Sandeep Nelavalli
+- Priyanka Settipalli
+- Pavan Chandramouleswara
+- Rohit
+- Siddhanth Rana
+- Snehal Mule
+- Nupur Ghosalkar
+- Vishnu S
+- Saksham Shivansh Gaur
+- Muskan Bhatt
+- Shritin Shetty
+- A. Harini
+- Suwathi Raja
+- Mahaveer Appini
+- Gauri Dhanawade
+- Surabhi Nair
+- Raj Thakkar
+- Arav Vashisht
+- Sai Praneet Reddy Chinthala
+- Rekha Rani
+- Anvitha Sathenapally
+- Keerthana Devanand
+- Sai Vignesh Chintala
+
+### Topics Discussed:
+
+- Task Updates:
+  - Sahil led the meeting and collected progress updates from volunteers.
+  - The team discussed the status and progress of Tasks 1, 3, 7, 673, and 622.
+  - Volunteers shared updates regarding their assigned tasks and ongoing work.
+
+- Volunteer Attendance and Group Management:
+  - The team discussed attendance and volunteer participation.
+  - Volunteers who have not been attending meetings will be removed from the respective team group to keep group participation and task coordination active.
+
+- Meeting Handover:
+  - This was the last Data Engineering meeting hosted by Janhavi Chavan.
+  - Sahil led the meeting and coordinated the task updates from volunteers.
+
+### Action Items:
+
+- Sahil:
+  - Continue collecting task updates from volunteers.
+  - Coordinate task progress and follow-ups for Tasks 1, 3, 7, 673, and 622.
+
+- Team Leads/Managers:
+  - Review volunteer attendance and remove volunteers who have not been attending meetings from the respective groups.
+
+- All Volunteers:
+  - Attend regular team meetings.
+  - Provide timely updates on assigned tasks.
+  - Communicate any blockers or support requirements to the team lead.
+
+</details>
